@@ -1,0 +1,33 @@
+{
+  "kind": "observation",
+  "columns": {
+    "object_id": "object_id",
+    "tf_id": "tf_id",
+    "context_id": "context_id",
+    "condition_id": "condition_id",
+    "replicate_id": "replicate_id",
+    "source_column": "source_column",
+    "value": "value",
+    "source_table": "source_table",
+    "normalization": "normalization",
+    "quality_note": "quality_note"
+  },
+  "metadata": {
+    "quantity": "relative_mRNA_RT_qPCR",
+    "unit": "relative_expression",
+    "source_id": "PS19",
+    "source_url": "https://doi.org/10.6084/m9.figshare.7667099.v3",
+    "processing": "author-provided relative values",
+    "scope": "cross_layer"
+  },
+  "objects": [
+    {
+      "kind": "gene",
+      "field": "object_id"
+    },
+    {
+      "kind": "node",
+      "field": "tf_id"
+    }
+  ]
+}

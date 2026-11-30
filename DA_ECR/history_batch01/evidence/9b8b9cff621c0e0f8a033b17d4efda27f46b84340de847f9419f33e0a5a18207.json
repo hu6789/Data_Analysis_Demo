@@ -1,0 +1,31 @@
+{
+  "fields": {
+    "condition": "TKO+Elk1FW",
+    "context_id": "G17_TKO+Elk1FW",
+    "error": "未报告于此单元格",
+    "gene_symbol": "Fos",
+    "object_id": "FOS",
+    "original_column": "H4K16ac_TKO+Elk1FW_TPA(30min)",
+    "processing": "author processed; transcribed exactly",
+    "quantity": "H4K16ac",
+    "sample_pairing": "condition-level summary; replicate IDs unavailable here",
+    "scope": "local",
+    "source": "PMC5364370 Table S2A mmc3.xlsx",
+    "source_cell": "CI253",
+    "species_cell": "Mus musculus MEF",
+    "stimulus": "TPA 50 ng/mL",
+    "target": "TSS -2kb/+1kb",
+    "tf_context": "ELK1 rescue",
+    "tf_id": "ELK1",
+    "time": "30",
+    "time_unit": "min",
+    "transcript": "NM_010234",
+    "unit": "source normalized ChIP read counts",
+    "use": "可作相对约束"
+  },
+  "kind": "observation",
+  "raw_value": "268",
+  "source_file": "/home/hu/DA_ECR/inputs/batch02/input/rescue.tsv",
+  "source_line": 48,
+  "value": 268.0
+}

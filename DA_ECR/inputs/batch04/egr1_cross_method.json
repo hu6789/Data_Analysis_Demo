@@ -1,0 +1,20 @@
+{
+  "tf": "ELK1", "gene": "EGR1", "window_min": [0, 30],
+  "comparison": "同一 TF–gene，两项独立研究、不同测法；小鼠 TCF-TKO MEF，WT ELK1 回补，50 ng/mL TPA；比较条件内 RNA 刺激响应。",
+  "groups": {
+    "A": {
+      "context_id": "G16_TKO_MEF_WT", "quantity": "total_RNA_normalized_reads",
+      "method": "RNA-seq", "scale": "总 RNA 归一化读数",
+      "fold_denominator": "该研究 WT 回补组刺激起点读数",
+      "stimulus_at_min": 0, "time_origin_definition": "以加入 TPA 为 0 min（任务指定）",
+      "accepted_time_origins": ["TPA", "TPA stimulation", "stimulus", "stimulation", "TPA addition"]
+    },
+    "B": {
+      "context_id": "M16_TKO_MEF_WT_50", "quantity": "Egr1_mRNA_over_GAPDH_graph_estimate",
+      "method": "RT-qPCR", "scale": "Egr1/GAPDH", "extraction": "图像估读",
+      "fold_denominator": "该研究 WT 回补组刺激起点的 Egr1/GAPDH",
+      "stimulus_at_min": 0, "time_origin_definition": "以加入 TPA 为 0 min（任务指定）",
+      "accepted_time_origins": ["TPA", "TPA stimulation", "stimulus", "stimulation", "TPA addition"]
+    }
+  }
+}

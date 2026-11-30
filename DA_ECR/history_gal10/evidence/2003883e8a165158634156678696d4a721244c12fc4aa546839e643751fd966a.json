@@ -1,0 +1,24 @@
+{
+  "fields": {
+    "cell": "budding yeast; GAL10 tracked locus",
+    "context_id": "P24_GAL10_DNA_tracking",
+    "error": "0.1",
+    "error_type": "unreported here",
+    "limitation": "author estimates of burst-onset peak; no independently measured baseline or unit TF coefficient",
+    "locator": "Fig S5B; Results",
+    "method": "DNA-label tracking; calibrated PP7 signal",
+    "object_id": "GAL10",
+    "processing": "author-reported estimate",
+    "quantity": "burst_onset_peak_initiation_rate_author_estimate",
+    "source_url": "https://doi.org/10.1016/j.molcel.2024.01.020",
+    "tf_id": "GAL4",
+    "time_definition": "aligned to transcription burst onset; peak statistic",
+    "unit": "RNA/s",
+    "use": "published method comparison"
+  },
+  "kind": "observation",
+  "raw_value": "1.1",
+  "source_file": "/home/hu/DA_ECR/inputs/gal10_rate_reference/rates.tsv",
+  "source_line": 3,
+  "value": 1.1
+}

@@ -1,0 +1,410 @@
+{
+  "interpretation": {
+    "use": "cross_layer_RNA_response_check",
+    "tf_role": "experimental_background",
+    "observable": "within_study_RNA_endpoint_fold",
+    "fold_unit": "dimensionless",
+    "baseline_definition": "同研究、同条件的窗口起点 RNA 观测",
+    "unresolved_components": [
+      "persistent_mark",
+      "GeneBase",
+      "acute_TF_effects",
+      "TF_interactions",
+      "transcription_resources",
+      "RNA_processing_and_turnover"
+    ],
+    "identified_edge_parameters": []
+  },
+  "tf": "ELK1",
+  "gene": "EGR1",
+  "comparison": "同一 TF–gene，两项独立研究、不同测法；小鼠 TCF-TKO MEF，WT ELK1 回补，50 ng/mL TPA；比较条件内 RNA 刺激响应。",
+  "window_min": [
+    0,
+    30
+  ],
+  "A": {
+    "design": {
+      "context_id": "G16_TKO_MEF_WT",
+      "quantity": "total_RNA_normalized_reads",
+      "method": "RNA-seq",
+      "scale": "总 RNA 归一化读数",
+      "fold_denominator": "该研究 WT 回补组刺激起点读数",
+      "stimulus_at_min": 0,
+      "time_origin_definition": "以加入 TPA 为 0 min（任务指定）",
+      "accepted_time_origins": [
+        "TPA",
+        "TPA stimulation",
+        "stimulus",
+        "stimulation",
+        "TPA addition"
+      ]
+    },
+    "samples": [
+      {
+        "evidence_id": "4f5ec2e021ef3727c0bc8d195e2b25eebde748049c67bb018cad8a132a4ba798",
+        "fields": {
+          "condition": "Elk1WT 0.3%FCS",
+          "context_id": "G16_TKO_MEF_WT",
+          "control": "matched 0.3% FCS baseline; empty-vector arm for rescue",
+          "n_error": "未报告于该单元格",
+          "object_id": "EGR1",
+          "perturbation": "WT",
+          "processing": "exact author normalized counts; no re-normalization",
+          "quantity": "total_RNA_normalized_reads",
+          "sample_id": "condition summary; unreported in cell",
+          "scope": "cross_layer",
+          "source": "PMID 27867007; GSE75667; Table S5 mmc6.xls",
+          "source_cell": "AB51",
+          "species_cell": "mouse TCF triple knockout MEF",
+          "tf_id": "ELK1",
+          "time": "0",
+          "time_unit": "min",
+          "transcript": "NM_007913",
+          "unit": "author-normalized reads",
+          "use": "可作相对约束；RNA输出，非绝对起始率"
+        },
+        "raw_value": "4317",
+        "value": 4317.0,
+        "source_file": "/home/hu/DA_ECR/inputs/batch03/rna.tsv",
+        "source_line": 20,
+        "minute": 0.0,
+        "status": "available",
+        "window_endpoint": "start"
+      },
+      {
+        "evidence_id": "b107ad56f36db6785fd17c76cdcb6c42ad88ee873d4cac15e01e380d3817d621",
+        "fields": {
+          "condition": "Elk1WT TPA",
+          "context_id": "G16_TKO_MEF_WT",
+          "control": "matched 0.3% FCS baseline; empty-vector arm for rescue",
+          "n_error": "未报告于该单元格",
+          "object_id": "EGR1",
+          "perturbation": "WT",
+          "processing": "exact author normalized counts; no re-normalization",
+          "quantity": "total_RNA_normalized_reads",
+          "sample_id": "condition summary; unreported in cell",
+          "scope": "cross_layer",
+          "source": "PMID 27867007; GSE75667; Table S5 mmc6.xls",
+          "source_cell": "AC51",
+          "species_cell": "mouse TCF triple knockout MEF",
+          "tf_id": "ELK1",
+          "time": "30",
+          "time_unit": "min",
+          "transcript": "NM_007913",
+          "unit": "author-normalized reads",
+          "use": "可作相对约束；RNA输出，非绝对起始率"
+        },
+        "raw_value": "23834",
+        "value": 23834.0,
+        "source_file": "/home/hu/DA_ECR/inputs/batch03/rna.tsv",
+        "source_line": 21,
+        "minute": 30.0,
+        "status": "available",
+        "window_endpoint": "end"
+      }
+    ],
+    "excluded_context_records": [],
+    "time_gaps": [],
+    "sampled_minutes": [
+      0.0,
+      30.0
+    ],
+    "start": {
+      "status": "available",
+      "value": 4317.0,
+      "ids": [
+        "4f5ec2e021ef3727c0bc8d195e2b25eebde748049c67bb018cad8a132a4ba798"
+      ]
+    },
+    "end": {
+      "status": "available",
+      "value": 23834.0,
+      "ids": [
+        "b107ad56f36db6785fd17c76cdcb6c42ad88ee873d4cac15e01e380d3817d621"
+      ]
+    },
+    "fold": 5.5209636321519575,
+    "issues": [],
+    "sampled_maximum": {
+      "value": 23834.0,
+      "minutes": [
+        30.0
+      ]
+    },
+    "peak_time": "连续时间峰值未确定"
+  },
+  "B": {
+    "design": {
+      "context_id": "M16_TKO_MEF_WT_50",
+      "quantity": "Egr1_mRNA_over_GAPDH_graph_estimate",
+      "method": "RT-qPCR",
+      "scale": "Egr1/GAPDH",
+      "extraction": "图像估读",
+      "fold_denominator": "该研究 WT 回补组刺激起点的 Egr1/GAPDH",
+      "stimulus_at_min": 0,
+      "time_origin_definition": "以加入 TPA 为 0 min（任务指定）",
+      "accepted_time_origins": [
+        "TPA",
+        "TPA stimulation",
+        "stimulus",
+        "stimulation",
+        "TPA addition"
+      ]
+    },
+    "samples": [
+      {
+        "evidence_id": "e6c6b6ae247a331f6cd536e35654686d94c0e6d0ef47ae0d9a358b29652b1a76",
+        "fields": {
+          "cell": "mouse TCF-TKO MEF",
+          "condition": "Elk-1WT; TPA 50 ng/mL at t=0",
+          "context_id": "M16_TKO_MEF_WT_50",
+          "locator": "p12 Fig4C green solid line",
+          "object_id": "EGR1",
+          "perturbation": "WT",
+          "pixel_y": "837.5",
+          "processing": "visual graph estimate; 1600px page: y=841 is zero, 55.5px/unit; near-zero baseline poorly resolved; selected points only",
+          "quantity": "Egr1_mRNA_over_GAPDH_graph_estimate",
+          "replicate": "no individual values; error bars not extracted",
+          "source_id": "M16",
+          "source_url": "https://discovery.ucl.ac.uk/id/eprint/10079339/1/emss-71459.pdf",
+          "tf_id": "ELK1",
+          "time": "0",
+          "time_unit": "min",
+          "unit": "Egr1/GAPDH",
+          "use": "relative kinetics; independent study"
+        },
+        "raw_value": "0.06",
+        "value": 0.06,
+        "source_file": "/home/hu/DA_ECR/inputs/batch04/egr1_qpcr.tsv",
+        "source_line": 2,
+        "minute": 0.0,
+        "status": "available",
+        "window_endpoint": "start"
+      },
+      {
+        "evidence_id": "bfc1bfb00614506c3c9e7e99a1019bd3192830fe6523e2ab59fadb104c418b04",
+        "fields": {
+          "cell": "mouse TCF-TKO MEF",
+          "condition": "Elk-1WT; TPA 50 ng/mL at t=0",
+          "context_id": "M16_TKO_MEF_WT_50",
+          "locator": "p12 Fig4C green solid line",
+          "object_id": "EGR1",
+          "perturbation": "WT",
+          "pixel_y": "827",
+          "processing": "visual graph estimate; 1600px page: y=841 is zero, 55.5px/unit; near-zero baseline poorly resolved; selected points only",
+          "quantity": "Egr1_mRNA_over_GAPDH_graph_estimate",
+          "replicate": "no individual values; error bars not extracted",
+          "source_id": "M16",
+          "source_url": "https://discovery.ucl.ac.uk/id/eprint/10079339/1/emss-71459.pdf",
+          "tf_id": "ELK1",
+          "time": "15",
+          "time_unit": "min",
+          "unit": "Egr1/GAPDH",
+          "use": "relative kinetics; independent study"
+        },
+        "raw_value": "0.25",
+        "value": 0.25,
+        "source_file": "/home/hu/DA_ECR/inputs/batch04/egr1_qpcr.tsv",
+        "source_line": 3,
+        "minute": 15.0,
+        "status": "available",
+        "window_endpoint": null
+      },
+      {
+        "evidence_id": "b6205265b6662ffbd8cc7358609b167db06d39f4bb16978234fbf9f90f7f570b",
+        "fields": {
+          "cell": "mouse TCF-TKO MEF",
+          "condition": "Elk-1WT; TPA 50 ng/mL at t=0",
+          "context_id": "M16_TKO_MEF_WT_50",
+          "locator": "p12 Fig4C green solid line",
+          "object_id": "EGR1",
+          "perturbation": "WT",
+          "pixel_y": "794",
+          "processing": "visual graph estimate; 1600px page: y=841 is zero, 55.5px/unit; near-zero baseline poorly resolved; selected points only",
+          "quantity": "Egr1_mRNA_over_GAPDH_graph_estimate",
+          "replicate": "no individual values; error bars not extracted",
+          "source_id": "M16",
+          "source_url": "https://discovery.ucl.ac.uk/id/eprint/10079339/1/emss-71459.pdf",
+          "tf_id": "ELK1",
+          "time": "30",
+          "time_unit": "min",
+          "unit": "Egr1/GAPDH",
+          "use": "relative kinetics; independent study"
+        },
+        "raw_value": "0.85",
+        "value": 0.85,
+        "source_file": "/home/hu/DA_ECR/inputs/batch04/egr1_qpcr.tsv",
+        "source_line": 4,
+        "minute": 30.0,
+        "status": "available",
+        "window_endpoint": "end"
+      },
+      {
+        "evidence_id": "05dfb4c0a9b2d98acfc87b6bf066295a3ee5454c14587b3265baaca6cc33a37e",
+        "fields": {
+          "cell": "mouse TCF-TKO MEF",
+          "condition": "Elk-1WT; TPA 50 ng/mL at t=0",
+          "context_id": "M16_TKO_MEF_WT_50",
+          "locator": "p12 Fig4C green solid line",
+          "object_id": "EGR1",
+          "perturbation": "WT",
+          "pixel_y": "782",
+          "processing": "visual graph estimate; 1600px page: y=841 is zero, 55.5px/unit; near-zero baseline poorly resolved; selected points only",
+          "quantity": "Egr1_mRNA_over_GAPDH_graph_estimate",
+          "replicate": "no individual values; error bars not extracted",
+          "source_id": "M16",
+          "source_url": "https://discovery.ucl.ac.uk/id/eprint/10079339/1/emss-71459.pdf",
+          "tf_id": "ELK1",
+          "time": "45",
+          "time_unit": "min",
+          "unit": "Egr1/GAPDH",
+          "use": "relative kinetics; independent study"
+        },
+        "raw_value": "1.06",
+        "value": 1.06,
+        "source_file": "/home/hu/DA_ECR/inputs/batch04/egr1_qpcr.tsv",
+        "source_line": 5,
+        "minute": 45.0,
+        "status": "available",
+        "window_endpoint": null
+      },
+      {
+        "evidence_id": "94d493e564cb02740aaf6496626083701fb1f1ca6ec435b96458b9f8ca41e8e8",
+        "fields": {
+          "cell": "mouse TCF-TKO MEF",
+          "condition": "Elk-1WT; TPA 50 ng/mL at t=0",
+          "context_id": "M16_TKO_MEF_WT_50",
+          "locator": "p12 Fig4C green solid line",
+          "object_id": "EGR1",
+          "perturbation": "WT",
+          "pixel_y": "796",
+          "processing": "visual graph estimate; 1600px page: y=841 is zero, 55.5px/unit; near-zero baseline poorly resolved; selected points only",
+          "quantity": "Egr1_mRNA_over_GAPDH_graph_estimate",
+          "replicate": "no individual values; error bars not extracted",
+          "source_id": "M16",
+          "source_url": "https://discovery.ucl.ac.uk/id/eprint/10079339/1/emss-71459.pdf",
+          "tf_id": "ELK1",
+          "time": "60",
+          "time_unit": "min",
+          "unit": "Egr1/GAPDH",
+          "use": "relative kinetics; independent study"
+        },
+        "raw_value": "0.81",
+        "value": 0.81,
+        "source_file": "/home/hu/DA_ECR/inputs/batch04/egr1_qpcr.tsv",
+        "source_line": 6,
+        "minute": 60.0,
+        "status": "available",
+        "window_endpoint": null
+      },
+      {
+        "evidence_id": "2672b62886c679f3b89f42693b080e47012666f645e8f3bc3a149260eea3ad8d",
+        "fields": {
+          "cell": "mouse TCF-TKO MEF",
+          "condition": "Elk-1WT; TPA 50 ng/mL at t=0",
+          "context_id": "M16_TKO_MEF_WT_50",
+          "locator": "p12 Fig4C green solid line",
+          "object_id": "EGR1",
+          "perturbation": "WT",
+          "pixel_y": "815",
+          "processing": "visual graph estimate; 1600px page: y=841 is zero, 55.5px/unit; near-zero baseline poorly resolved; selected points only",
+          "quantity": "Egr1_mRNA_over_GAPDH_graph_estimate",
+          "replicate": "no individual values; error bars not extracted",
+          "source_id": "M16",
+          "source_url": "https://discovery.ucl.ac.uk/id/eprint/10079339/1/emss-71459.pdf",
+          "tf_id": "ELK1",
+          "time": "75",
+          "time_unit": "min",
+          "unit": "Egr1/GAPDH",
+          "use": "relative kinetics; independent study"
+        },
+        "raw_value": "0.47",
+        "value": 0.47,
+        "source_file": "/home/hu/DA_ECR/inputs/batch04/egr1_qpcr.tsv",
+        "source_line": 7,
+        "minute": 75.0,
+        "status": "available",
+        "window_endpoint": null
+      },
+      {
+        "evidence_id": "aa01c087789784be0fa8375090370db032ead861fe22621f760667b4f587051e",
+        "fields": {
+          "cell": "mouse TCF-TKO MEF",
+          "condition": "Elk-1WT; TPA 50 ng/mL at t=0",
+          "context_id": "M16_TKO_MEF_WT_50",
+          "locator": "p12 Fig4C green solid line",
+          "object_id": "EGR1",
+          "perturbation": "WT",
+          "pixel_y": "822",
+          "processing": "visual graph estimate; 1600px page: y=841 is zero, 55.5px/unit; near-zero baseline poorly resolved; selected points only",
+          "quantity": "Egr1_mRNA_over_GAPDH_graph_estimate",
+          "replicate": "no individual values; error bars not extracted",
+          "source_id": "M16",
+          "source_url": "https://discovery.ucl.ac.uk/id/eprint/10079339/1/emss-71459.pdf",
+          "tf_id": "ELK1",
+          "time": "90",
+          "time_unit": "min",
+          "unit": "Egr1/GAPDH",
+          "use": "relative kinetics; independent study"
+        },
+        "raw_value": "0.34",
+        "value": 0.34,
+        "source_file": "/home/hu/DA_ECR/inputs/batch04/egr1_qpcr.tsv",
+        "source_line": 8,
+        "minute": 90.0,
+        "status": "available",
+        "window_endpoint": null
+      }
+    ],
+    "excluded_context_records": [],
+    "time_gaps": [],
+    "sampled_minutes": [
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0
+    ],
+    "start": {
+      "status": "available",
+      "value": 0.06,
+      "ids": [
+        "e6c6b6ae247a331f6cd536e35654686d94c0e6d0ef47ae0d9a358b29652b1a76"
+      ]
+    },
+    "end": {
+      "status": "available",
+      "value": 0.85,
+      "ids": [
+        "b6205265b6662ffbd8cc7358609b167db06d39f4bb16978234fbf9f90f7f570b"
+      ]
+    },
+    "fold": 14.166666666666666,
+    "issues": [],
+    "sampled_maximum": {
+      "value": 1.06,
+      "minutes": [
+        45.0
+      ]
+    },
+    "peak_time": "连续时间峰值未确定"
+  },
+  "fold_ratio_B_over_A": 2.5659771754636234,
+  "hypothetical_B_baseline": {
+    "quantity": "RNA_window_start",
+    "required": 0.15395863052781739,
+    "shift": 0.09395863052781739,
+    "scale": "Egr1/GAPDH"
+  },
+  "GeneBase": "未标定",
+  "per_unit_TF_effect": "未标定",
+  "摘要": {
+    "A 组 RNA 窗口倍数": "5.52",
+    "B 组 RNA 窗口倍数": "14.17",
+    "RNA 响应倍数之比 B/A": "2.57",
+    "假设 B 组 RNA 起点": "0.154",
+    "相对 B 组 RNA 起点的位移": "0.094"
+  }
+}

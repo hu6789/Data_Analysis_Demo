@@ -1,0 +1,22 @@
+{
+  "kind": "reaction_formula",
+  "columns": {
+    "reaction_id": "reaction_id",
+    "rate_expression": "rate_expression",
+    "stoichiometry": "stoichiometry"
+  },
+  "metadata": {
+    "rate_unit": "fold/min",
+    "parameter_units": {
+      "k": "1/min",
+      "A": "fold"
+    },
+    "source": "Empirical step response fitted to Egr1 at 0,5,15 min"
+  },
+  "objects": [
+    {
+      "kind": "edge",
+      "field": "reaction_id"
+    }
+  ]
+}

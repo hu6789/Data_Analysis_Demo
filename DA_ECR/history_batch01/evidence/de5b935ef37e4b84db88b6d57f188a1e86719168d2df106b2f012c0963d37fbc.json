@@ -1,0 +1,28 @@
+{
+  "fields": {
+    "cell": "大鼠 C6",
+    "condition": "WT ATF5；撤血清24 h",
+    "denominator": "ATF5组内源ARE",
+    "error": "SEM",
+    "gene_id": "EGR1",
+    "lower": "未报告",
+    "method": "未报告",
+    "n": "3",
+    "object_id": "EGR1",
+    "panel": "4B",
+    "qualifier": "未报告",
+    "quantity": "H3K14ac_ChIP_reference_anchor",
+    "scope": "local",
+    "source_id": "L11",
+    "target_site": "未报告",
+    "tf_id": "ATF5",
+    "unit": "relative %",
+    "upper": "未报告",
+    "use": "仅为作者设定的分母，不能拟合标记比例"
+  },
+  "kind": "observation",
+  "raw_value": "100",
+  "source_file": "/home/hu/DA_ECR/inputs/batch01/input/promoter_values.tsv",
+  "source_line": 2,
+  "value": 100.0
+}

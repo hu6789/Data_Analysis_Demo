@@ -1,0 +1,13 @@
+condition_id	perturbation	medium	replicate_id	time_description	source_column	value
+siNT_DMEM_F12	siNT	DMEM/F12	Rep1	DMEM/F12 comparator; elapsed time not specified in CSV	siNT +DMEM/F12 Rep1	0.041237113
+siNT_DMEM_F12	siNT	DMEM/F12	Rep2	DMEM/F12 comparator; elapsed time not specified in CSV	siNT +DMEM/F12 Rep2	0.32
+siNT_DMEM_F12	siNT	DMEM/F12	Rep3	DMEM/F12 comparator; elapsed time not specified in CSV	siNT +DMEM/F12 Rep3	0.006134969
+siELK1_DMEM_F12	siELK1	DMEM/F12	Rep1	DMEM/F12 comparator; elapsed time not specified in CSV	siELK1 +DMEM/F12 Rep1	0.020618557
+siELK1_DMEM_F12	siELK1	DMEM/F12	Rep2	DMEM/F12 comparator; elapsed time not specified in CSV	siELK1 +DMEM/F12 Rep2	0.09
+siELK1_DMEM_F12	siELK1	DMEM/F12	Rep3	DMEM/F12 comparator; elapsed time not specified in CSV	siELK1 +DMEM/F12 Rep3	0.006134969
+siNT_MIM	siNT	MIM	Rep1	15 min after switch to MIM	siNT +MIM Rep1	1
+siNT_MIM	siNT	MIM	Rep2	15 min after switch to MIM	siNT +MIM Rep2	1
+siNT_MIM	siNT	MIM	Rep3	15 min after switch to MIM	siNT +MIM Rep3	1
+siELK1_MIM	siELK1	MIM	Rep1	15 min after switch to MIM	siELK1 +MIM Rep1	0.422680412
+siELK1_MIM	siELK1	MIM	Rep2	15 min after switch to MIM	siELK1 +MIM Rep2	0.71
+siELK1_MIM	siELK1	MIM	Rep3	15 min after switch to MIM	siELK1 +MIM Rep3	0.098159509

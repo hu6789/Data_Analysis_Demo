@@ -1,0 +1,39 @@
+{
+  "kind": "relation",
+  "columns": {
+    "source_id": "source_id",
+    "panel": "panel",
+    "source_object": "source_object",
+    "relation": "relation",
+    "target_object": "target_object",
+    "gene_id": "gene_id",
+    "tf_id": "tf_id",
+    "target_site": "target_site",
+    "cell": "cell",
+    "context_id": "context_id",
+    "control": "control",
+    "time": "time",
+    "readout": "readout",
+    "n": "n",
+    "scope": "scope",
+    "use": "use",
+    "processing": "processing",
+    "value_status": "value_status",
+    "limitation": "limitation",
+    "other_tf": "other_tf"
+  },
+  "objects": [
+    {
+      "kind": "gene",
+      "field": "gene_id"
+    },
+    {
+      "kind": "node",
+      "field": "tf_id"
+    },
+    {
+      "kind": "node",
+      "field": "other_tf"
+    }
+  ]
+}

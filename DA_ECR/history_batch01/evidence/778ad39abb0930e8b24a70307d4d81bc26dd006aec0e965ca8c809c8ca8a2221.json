@@ -1,0 +1,26 @@
+{
+  "fields": {
+    "cell": "mouse TCF-TKO MEF",
+    "condition": "TPA 50 ng/mL",
+    "context_id": "G16_TKO_MEF_deltaFW",
+    "locator": "Table S5 AM68",
+    "object_id": "EGR3",
+    "perturbation": "deltaFW",
+    "processing": "author table cell; no refit",
+    "quantity": "intronic_RNA_normalized_reads",
+    "replicate": "supplement summary; no individual replicate ID",
+    "source_id": "G16",
+    "source_url": "https://ars.els-cdn.com/content/image/1-s2.0-S1097276516306396-mmc6.xls",
+    "tf_id": "ELK1",
+    "time": "30",
+    "time_unit": "min",
+    "transcript": "NM_018781",
+    "unit": "normalized reads",
+    "use": "relative response"
+  },
+  "kind": "observation",
+  "raw_value": "2",
+  "source_file": "/home/hu/DA_ECR/inputs/batch04/egr3.tsv",
+  "source_line": 15,
+  "value": 2.0
+}

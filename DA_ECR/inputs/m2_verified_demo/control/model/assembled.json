@@ -1,0 +1,494 @@
+{
+  "graph_id": "m2_memory_runtime",
+  "cell_id": "m2_control",
+  "gene_section": [
+    {
+      "gene_id": "G1",
+      "requirement_id": "current",
+      "purpose": "dynamic_transcription",
+      "input_edges": [
+        "Z_to_G1",
+        "A_to_G1"
+      ],
+      "input_nodes": [
+        "Z",
+        "A"
+      ],
+      "criteria": {
+        "context_id": "synthetic_test"
+      },
+      "related_readout_ids": [],
+      "reason": "动态公式与 gene、背景及 graph 输入边匹配",
+      "status": "selected",
+      "selected": {
+        "evidence_id": "40b33a9b231021d2081d3f630bb39ebc787acfed77f8f8bb5faa79b488c1f435",
+        "bindings": [
+          {
+            "edge_id": "Z_to_G1",
+            "node_id": "Z",
+            "role": "tf_effect",
+            "state_id": "Z"
+          },
+          {
+            "edge_id": "A_to_G1",
+            "node_id": "A",
+            "role": "mark_write",
+            "state_id": "A.occ",
+            "target_site": "test_site"
+          }
+        ],
+        "plan": {
+          "base_mapping": {
+            "base_at_reference": 1.4,
+            "formula_id": "linear_mark_gene_base",
+            "gene_id": "G1",
+            "gene_value_unit": "initiations/(copy*min)",
+            "mark_state_id": "M",
+            "reference_mark": 0,
+            "slope": 1,
+            "source": "synthetic_runtime_test",
+            "valid_max": 1,
+            "valid_min": 0
+          },
+          "gene_id": "G1",
+          "mark_write": {
+            "formula_id": "first_order_mark_write",
+            "gene_id": "G1",
+            "mark_state_id": "M",
+            "occupancy_state_id": "A.occ",
+            "source": "synthetic_runtime_test",
+            "write_rate_per_s": 0.011552453009332421
+          },
+          "tf_effect": {
+            "formula_id": "linear_tf_fold",
+            "gene_id": "G1",
+            "gene_value_unit": "initiations/(copy*min)",
+            "reference": 0,
+            "slope": 0.25,
+            "source": "synthetic_runtime_test",
+            "tf_state_id": "Z",
+            "tf_unit": "nM",
+            "valid_max": 10,
+            "valid_min": 0
+          }
+        }
+      }
+    },
+    {
+      "gene_id": "G2",
+      "requirement_id": "current",
+      "purpose": "dynamic_transcription",
+      "input_edges": [
+        "Z_to_G2"
+      ],
+      "input_nodes": [
+        "Z"
+      ],
+      "criteria": {
+        "context_id": "synthetic_test"
+      },
+      "related_readout_ids": [],
+      "reason": "动态公式与 gene、背景及 graph 输入边匹配",
+      "status": "selected",
+      "selected": {
+        "evidence_id": "d313224b0f973d0c93567fd164d974c69b5d1e06d324ec989a2381672ec29e4c",
+        "bindings": [
+          {
+            "edge_id": "Z_to_G2",
+            "node_id": "Z",
+            "role": "tf_effect",
+            "state_id": "Z"
+          }
+        ],
+        "plan": {
+          "fixed_base": {
+            "gene_value_unit": "initiations/(copy*min)",
+            "source": "synthetic_runtime_test",
+            "value": 1
+          },
+          "gene_id": "G2",
+          "tf_effect": {
+            "formula_id": "linear_tf_fold",
+            "gene_id": "G2",
+            "gene_value_unit": "initiations/(copy*min)",
+            "reference": 0,
+            "slope": 0.5,
+            "source": "synthetic_runtime_test",
+            "tf_state_id": "Z",
+            "tf_unit": "nM",
+            "valid_max": 10,
+            "valid_min": 0
+          }
+        }
+      }
+    }
+  ],
+  "context_id": "synthetic_test",
+  "reaction_section": [
+    {
+      "reaction_id": "step_1",
+      "formula_evidence_id": "a929dcc55135f7bcedc0e438c222f26aa1e9c01cf51e261939839c77ffbc72fd",
+      "rate_expression": "k * X",
+      "rate_unit": "nM/min",
+      "stoichiometry": {
+        "X": -1,
+        "Y": 1
+      },
+      "states": {
+        "X": {
+          "state_id": "X",
+          "initial": {
+            "value": 8,
+            "unit": "nM"
+          }
+        },
+        "Y": {
+          "state_id": "Y",
+          "initial": {
+            "value": 0,
+            "unit": "nM"
+          }
+        }
+      },
+      "parameters": {
+        "k": {
+          "value": 0.5,
+          "unit": "min^-1",
+          "source": "synthetic_test"
+        }
+      },
+      "status": "inputs_bound",
+      "gaps": []
+    },
+    {
+      "reaction_id": "step_2",
+      "formula_evidence_id": "a8d8de439f386ba6f45168ba1d010194d723a636cd456875a8cc5f38d9b1ed19",
+      "rate_expression": "k * Y",
+      "rate_unit": "nM/min",
+      "stoichiometry": {
+        "Y": -1,
+        "Z": 1
+      },
+      "states": {
+        "Y": {
+          "state_id": "Y",
+          "initial": {
+            "value": 0,
+            "unit": "nM"
+          }
+        },
+        "Z": {
+          "state_id": "Z",
+          "initial": {
+            "value": 0,
+            "unit": "nM"
+          }
+        }
+      },
+      "parameters": {
+        "k": {
+          "value": 0.5,
+          "unit": "min^-1",
+          "source": "synthetic_test"
+        }
+      },
+      "status": "inputs_bound",
+      "gaps": []
+    }
+  ],
+  "execution_plan": {
+    "node": {
+      "graph_id": "m2_memory_runtime",
+      "stage": "node",
+      "batches": [
+        {
+          "batch": 1,
+          "commit": "after_batch",
+          "steps": [
+            {
+              "step_id": "node/step_1",
+              "reaction_id": "step_1",
+              "formula_evidence_id": "a929dcc55135f7bcedc0e438c222f26aa1e9c01cf51e261939839c77ffbc72fd",
+              "output_kind": "rate",
+              "output_unit": "nM/min",
+              "reads": {
+                "X": {
+                  "state_id": "X",
+                  "read_from": "batch_start"
+                }
+              },
+              "writes": [
+                {
+                  "symbol": "X",
+                  "state_id": "X",
+                  "coefficient": -1
+                },
+                {
+                  "symbol": "Y",
+                  "state_id": "Y",
+                  "coefficient": 1
+                }
+              ],
+              "binding_status": "inputs_bound",
+              "gaps": []
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "commit": "after_batch",
+          "steps": [
+            {
+              "step_id": "node/step_2",
+              "reaction_id": "step_2",
+              "formula_evidence_id": "a8d8de439f386ba6f45168ba1d010194d723a636cd456875a8cc5f38d9b1ed19",
+              "output_kind": "rate",
+              "output_unit": "nM/min",
+              "reads": {
+                "Y": {
+                  "state_id": "Y",
+                  "read_from": "batch_start"
+                }
+              },
+              "writes": [
+                {
+                  "symbol": "Y",
+                  "state_id": "Y",
+                  "coefficient": -1
+                },
+                {
+                  "symbol": "Z",
+                  "state_id": "Z",
+                  "coefficient": 1
+                }
+              ],
+              "binding_status": "inputs_bound",
+              "gaps": []
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "processes": [
+        {
+          "id": "P_decay",
+          "state_id": "P",
+          "state_unit": "nM",
+          "half_life": {
+            "value": 1,
+            "unit": "min",
+            "source": "synthetic_test"
+          }
+        },
+        {
+          "id": "P_G1_decay",
+          "state_id": "P_G1",
+          "state_unit": "molecule",
+          "half_life": {
+            "value": 1,
+            "unit": "min",
+            "source": "synthetic_runtime_test"
+          }
+        },
+        {
+          "id": "P_G2_decay",
+          "state_id": "P_G2",
+          "state_unit": "molecule",
+          "half_life": {
+            "value": 1,
+            "unit": "min",
+            "source": "synthetic_runtime_test"
+          }
+        }
+      ],
+      "gaps": []
+    },
+    "gene": {
+      "plans": [
+        {
+          "base_mapping": {
+            "base_at_reference": 1.4,
+            "formula_id": "linear_mark_gene_base",
+            "gene_id": "G1",
+            "gene_value_unit": "initiations/(copy*min)",
+            "mark_state_id": "M",
+            "reference_mark": 0,
+            "slope": 1,
+            "source": "synthetic_runtime_test",
+            "valid_max": 1,
+            "valid_min": 0
+          },
+          "gene_id": "G1",
+          "mark_write": {
+            "formula_id": "first_order_mark_write",
+            "gene_id": "G1",
+            "mark_state_id": "M",
+            "occupancy_state_id": "A.occ",
+            "source": "synthetic_runtime_test",
+            "write_rate_per_s": 0.011552453009332421
+          },
+          "tf_effect": {
+            "formula_id": "linear_tf_fold",
+            "gene_id": "G1",
+            "gene_value_unit": "initiations/(copy*min)",
+            "reference": 0,
+            "slope": 0.25,
+            "source": "synthetic_runtime_test",
+            "tf_state_id": "Z",
+            "tf_unit": "nM",
+            "valid_max": 10,
+            "valid_min": 0
+          },
+          "coverage": {
+            "gene_id": "G1",
+            "requirement_id": "current",
+            "status": "covered",
+            "owners": {
+              "base": [
+                {
+                  "binding_id": "base_mapping",
+                  "formula_evidence_id": "40b33a9b231021d2081d3f630bb39ebc787acfed77f8f8bb5faa79b488c1f435"
+                }
+              ],
+              "edge/Z_to_G1": [
+                {
+                  "binding_id": "tf_effect",
+                  "formula_evidence_id": "40b33a9b231021d2081d3f630bb39ebc787acfed77f8f8bb5faa79b488c1f435"
+                }
+              ],
+              "edge/A_to_G1": [
+                {
+                  "binding_id": "mark_write",
+                  "formula_evidence_id": "40b33a9b231021d2081d3f630bb39ebc787acfed77f8f8bb5faa79b488c1f435"
+                }
+              ]
+            },
+            "issues": []
+          },
+          "requirement_id": "current",
+          "formula_evidence_id": "40b33a9b231021d2081d3f630bb39ebc787acfed77f8f8bb5faa79b488c1f435",
+          "bindings": [
+            {
+              "edge_id": "Z_to_G1",
+              "node_id": "Z",
+              "role": "tf_effect",
+              "state_id": "Z"
+            },
+            {
+              "edge_id": "A_to_G1",
+              "node_id": "A",
+              "role": "mark_write",
+              "state_id": "A.occ",
+              "target_site": "test_site"
+            }
+          ]
+        },
+        {
+          "fixed_base": {
+            "gene_value_unit": "initiations/(copy*min)",
+            "source": "synthetic_runtime_test",
+            "value": 1
+          },
+          "gene_id": "G2",
+          "tf_effect": {
+            "formula_id": "linear_tf_fold",
+            "gene_id": "G2",
+            "gene_value_unit": "initiations/(copy*min)",
+            "reference": 0,
+            "slope": 0.5,
+            "source": "synthetic_runtime_test",
+            "tf_state_id": "Z",
+            "tf_unit": "nM",
+            "valid_max": 10,
+            "valid_min": 0
+          },
+          "coverage": {
+            "gene_id": "G2",
+            "requirement_id": "current",
+            "status": "covered",
+            "owners": {
+              "base": [
+                {
+                  "binding_id": "fixed_base",
+                  "formula_evidence_id": "d313224b0f973d0c93567fd164d974c69b5d1e06d324ec989a2381672ec29e4c"
+                }
+              ],
+              "edge/Z_to_G2": [
+                {
+                  "binding_id": "tf_effect",
+                  "formula_evidence_id": "d313224b0f973d0c93567fd164d974c69b5d1e06d324ec989a2381672ec29e4c"
+                }
+              ]
+            },
+            "issues": []
+          },
+          "requirement_id": "current",
+          "formula_evidence_id": "d313224b0f973d0c93567fd164d974c69b5d1e06d324ec989a2381672ec29e4c",
+          "bindings": [
+            {
+              "edge_id": "Z_to_G2",
+              "node_id": "Z",
+              "role": "tf_effect",
+              "state_id": "Z"
+            }
+          ]
+        }
+      ],
+      "gaps": []
+    },
+    "behavior": {
+      "plans": [
+        {
+          "id": "B_G1",
+          "kind": "transcription_initiation",
+          "input_edge": "G1_output",
+          "gene_id": "G1",
+          "gene_copies": 1,
+          "effects": [
+            {
+              "state_id": "R",
+              "coefficient": -1,
+              "unit": "molecule"
+            },
+            {
+              "state_id": "P_G1",
+              "coefficient": 1,
+              "unit": "molecule"
+            }
+          ],
+          "tuning": {
+            "factor": 1,
+            "source": "synthetic_runtime_test"
+          }
+        },
+        {
+          "id": "B_G2",
+          "kind": "transcription_initiation",
+          "input_edge": "G2_output",
+          "gene_id": "G2",
+          "gene_copies": 1,
+          "effects": [
+            {
+              "state_id": "R",
+              "coefficient": -1,
+              "unit": "molecule"
+            },
+            {
+              "state_id": "P_G2",
+              "coefficient": 1,
+              "unit": "molecule"
+            }
+          ],
+          "tuning": {
+            "factor": 1,
+            "source": "synthetic_runtime_test"
+          }
+        }
+      ],
+      "gaps": []
+    }
+  },
+  "assembly_issues": [],
+  "assembly_status": "assembled"
+}

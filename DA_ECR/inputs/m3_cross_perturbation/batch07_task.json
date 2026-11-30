@@ -1,0 +1,55 @@
+{
+  "mode": "rna_replicates",
+  "main_tf": "ELK1",
+  "secondary_tfs": [],
+  "main_gene": "EGR1",
+  "quantity": "relative_mRNA_RT_qPCR",
+  "unit": "relative_expression",
+  "task_id": "batch07_rna_comparison",
+  "source_directory": "batch07",
+  "secondary_genes": [
+    "EGR2",
+    "EGR3",
+    "B2M",
+    "BTG2",
+    "ELK1",
+    "FOSL1",
+    "GAPDH",
+    "SPARCL1"
+  ],
+  "scope_fields": [
+    "object_id",
+    "tf_id",
+    "context_id",
+    "quantity",
+    "source_table",
+    "source_id",
+    "normalization"
+  ],
+  "comparisons": [
+    {
+      "id": "mesoderm_MIM",
+      "context_id": "PS19_Fig6_mim",
+      "control": "siNT +MIM",
+      "treated": "siELK1 +MIM"
+    },
+    {
+      "id": "mesoderm_DMEM_F12",
+      "context_id": "PS19_Fig6_mim",
+      "control": "siNT +DMEM/F12",
+      "treated": "siELK1 +DMEM/F12"
+    },
+    {
+      "id": "mesoderm",
+      "context_id": "PS19_Fig6_meso_hesc",
+      "control": "Meso. +siNT",
+      "treated": "Meso. +siELK1"
+    },
+    {
+      "id": "hESC",
+      "context_id": "PS19_Fig6_meso_hesc",
+      "control": "hESC +siNT",
+      "treated": "hESC +siELK1"
+    }
+  ]
+}

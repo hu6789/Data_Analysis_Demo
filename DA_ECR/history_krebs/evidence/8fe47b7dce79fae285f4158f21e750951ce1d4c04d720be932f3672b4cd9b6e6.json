@@ -1,0 +1,24 @@
+{
+  "fields": {
+    "cell": "TKO mouse embryonic stem cells",
+    "cohort_id": "K25_mouse_TKO_mESC_EV1",
+    "context_id": "K25_mouse_TKO_mESC_EV1",
+    "object_id": "NM_145416.3",
+    "processing": "author-provided promoter state frequency; no numerical conversion",
+    "quantity": "promoter_state_frequency_SMF",
+    "scope": "population_descriptive",
+    "source": "DOI:10.1038/s44320-025-00094-5",
+    "source_column": "nucleosome",
+    "source_file_name": "44320_2025_94_MOESM5_ESM.xlsx",
+    "source_row": "4723",
+    "source_sheet": "Dataset EV1",
+    "state": "nucleosome",
+    "transcript_id": "NM_145416.3",
+    "unit": "percent"
+  },
+  "kind": "observation",
+  "raw_value": "17.3435106961119",
+  "source_file": "/home/hu/DA_ECR/inputs/krebs_ev1/observations.tsv",
+  "source_line": 28329,
+  "value": 17.3435106961119
+}

@@ -1,0 +1,65 @@
+{
+  "graph_id": "TPA_mark_fold_replay",
+  "nodes": [
+    {
+      "id": "H3K4me3"
+    },
+    {
+      "id": "H3K9acS10ph"
+    }
+  ],
+  "edges": [],
+  "genes": [],
+  "reactions": [
+    {
+      "id": "H3K4me3",
+      "formula_evidence_id": "2e77e5073f205392460aae4948fef3d241305c83a2390e89810a4c9f8c134bd7",
+      "state_bindings": {
+        "Y": {
+          "state_id": "H3K4me3",
+          "unit": "fold"
+        }
+      },
+      "parameters": {
+        "k": {
+          "value": 0.0001,
+          "unit": "1/min",
+          "source": "EGR1 training evidence: 622fd383e883bc6041b76421c5df07154428f0cae1b316add53c2611a2f4b770,5bc0361ddb0dcadc181bcde83243a026e8cc6735933419ac85948cc46b17ff2b,31767c4ac4964b5d2fb8117e40a2246169909e36676f4c1858c52e1ac6300c28"
+        },
+        "A": {
+          "value": 166.72831795978334,
+          "unit": "fold",
+          "source": "EGR1 training evidence: 622fd383e883bc6041b76421c5df07154428f0cae1b316add53c2611a2f4b770,5bc0361ddb0dcadc181bcde83243a026e8cc6735933419ac85948cc46b17ff2b,31767c4ac4964b5d2fb8117e40a2246169909e36676f4c1858c52e1ac6300c28"
+        }
+      }
+    },
+    {
+      "id": "H3K9acS10ph",
+      "formula_evidence_id": "63d546501603fe3739facc9d5e83143a8c34dc776f60422e9f77ed3f8dca49d3",
+      "state_bindings": {
+        "Y": {
+          "state_id": "H3K9acS10ph",
+          "unit": "fold"
+        }
+      },
+      "parameters": {
+        "k": {
+          "value": 0.1377209468893946,
+          "unit": "1/min",
+          "source": "EGR1 training evidence: cb763af0ac10552bc48ac26c85dd64cb6b30fa859a282e61ef4dd0d27f898c05,46723a33fdefa5abf04ea77854ca46b1988060f05681ead104dffbed4b142f02,9a648b07fd4311906b3e85b90d95125822b800f5640e9a73f56459309b9d99ba"
+        },
+        "A": {
+          "value": 1.7091480122420393,
+          "unit": "fold",
+          "source": "EGR1 training evidence: cb763af0ac10552bc48ac26c85dd64cb6b30fa859a282e61ef4dd0d27f898c05,46723a33fdefa5abf04ea77854ca46b1988060f05681ead104dffbed4b142f02,9a648b07fd4311906b3e85b90d95125822b800f5640e9a73f56459309b9d99ba"
+        }
+      }
+    }
+  ],
+  "node_batches": [
+    [
+      "H3K4me3",
+      "H3K9acS10ph"
+    ]
+  ]
+}

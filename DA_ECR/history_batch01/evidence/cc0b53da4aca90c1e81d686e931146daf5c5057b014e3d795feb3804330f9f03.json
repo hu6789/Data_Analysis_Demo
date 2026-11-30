@@ -1,0 +1,25 @@
+{
+  "fields": {
+    "context_id": "K99_hepatocyte_model",
+    "initial_nM": "R_G=0; SOS=34; R_G_S=0",
+    "locator": "kholodenko_demin_moehren_hoek_1999.cellml component v10",
+    "origin": "两项均为公开模型移用；本批未拟合。",
+    "original": "k10 * R_G * SOS - k10_ * R_G_S",
+    "parameters": "k10=0.01 nM^-1 s^-1; k10_=0.06 s^-1",
+    "rate_expression": "0.01 * R_G * SOS - 0.06 * R_G_S",
+    "reaction_id": "K99_v10",
+    "scope": "local",
+    "source_id": "K99",
+    "species": "R_G=磷酸化EGFR二聚体与Grb2；SOS=游离SOS；R_G_S=受体-Grb2-SOS，不含Shc",
+    "stoichiometry": {
+      "R_G": -1,
+      "R_G_S": 1,
+      "SOS": -1
+    },
+    "unit": "nM/s",
+    "use": "可作局部定量"
+  },
+  "kind": "reaction_formula",
+  "source_file": "/home/hu/DA_ECR/inputs/batch01/input/recruitment.tsv",
+  "source_line": 2
+}

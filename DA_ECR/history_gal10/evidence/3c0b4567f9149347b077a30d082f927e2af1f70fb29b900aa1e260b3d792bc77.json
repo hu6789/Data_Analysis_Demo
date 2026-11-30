@@ -1,0 +1,25 @@
+{
+  "fields": {
+    "context_id": "P24_YTL639_cell5_20200130_132731",
+    "frame_index": "377",
+    "measured_object": "GAL4",
+    "object_id": "GAL10",
+    "processing": "author processed signal or binary label; no conversion to RNA counts",
+    "quantity": "Gal4_detected_binding_label",
+    "sampling_interval_s": "1",
+    "source_archive": "analysis.zip",
+    "source_line": "378",
+    "source_member": "analysis/YTL639_2020_01_30__13_27_31_cellnr_5_trk_results_bg_sub_red_digital.txt",
+    "source_url": "https://doi.org/10.5281/zenodo.7858747",
+    "tf_id": "GAL4",
+    "trace_id": "YTL639_2020_01_30__13_27_31_cellnr_5",
+    "unit": "binary_label",
+    "use": "descriptive trajectory observation",
+    "window": "author frameWindow [150,700]; pilot uses strictly interior zero-based array indices 151..699"
+  },
+  "kind": "observation",
+  "raw_value": "0.000000000000000000e+00",
+  "source_file": "/home/hu/DA_ECR/inputs/gal10_pilot/trace.tsv",
+  "source_line": 1326,
+  "value": 0.0
+}

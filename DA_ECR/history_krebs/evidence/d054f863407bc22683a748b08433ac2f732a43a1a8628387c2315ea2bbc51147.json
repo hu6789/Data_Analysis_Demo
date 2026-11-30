@@ -1,0 +1,23 @@
+{
+  "fields": {
+    "context_id": "K25_Drosophila_S2_EV2",
+    "object_id": "K25_Drosophila_S2_EV2",
+    "population_size": "5912",
+    "processing": "unweighted descriptive summary across all source promoter records",
+    "quantity": "promoter_state_frequency_descriptive_summary",
+    "scope": "population_descriptive",
+    "source": "DOI:10.1038/s44320-025-00094-5",
+    "source_column": "nucleosome",
+    "source_file_name": "44320_2025_94_MOESM6_ESM.xlsx",
+    "source_row": "2-5913",
+    "source_sheet": "Dataset EV2",
+    "state": "nucleosome",
+    "statistic": "median",
+    "unit": "percent"
+  },
+  "kind": "observation",
+  "raw_value": "90.7968728802062",
+  "source_file": "/home/hu/DA_ECR/inputs/krebs_state_audit/state_summary.tsv",
+  "source_line": 17,
+  "value": 90.7968728802062
+}

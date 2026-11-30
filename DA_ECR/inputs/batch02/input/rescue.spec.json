@@ -1,0 +1,38 @@
+{
+  "kind": "observation",
+  "columns": {
+    "object_id": "object_id",
+    "gene_symbol": "gene_symbol",
+    "transcript": "transcript",
+    "quantity": "quantity",
+    "value": "value",
+    "unit": "unit",
+    "context_id": "context_id",
+    "condition": "condition",
+    "time": "time",
+    "time_unit": "time_unit",
+    "stimulus": "stimulus",
+    "species_cell": "species_cell",
+    "target": "target",
+    "scope": "scope",
+    "sample_pairing": "sample_pairing",
+    "error": "error",
+    "source": "source",
+    "source_cell": "source_cell",
+    "original_column": "original_column",
+    "processing": "processing",
+    "use": "use",
+    "tf_context": "tf_context",
+    "tf_id": "tf_id"
+  },
+  "objects": [
+    {
+      "kind": "gene",
+      "field": "object_id"
+    },
+    {
+      "kind": "node",
+      "field": "tf_id"
+    }
+  ]
+}

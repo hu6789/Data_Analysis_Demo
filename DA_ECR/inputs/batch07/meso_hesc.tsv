@@ -1,0 +1,73 @@
+object_id	tf_id	context_id	condition_id	replicate_id	source_column	value	source_table	normalization	quality_note
+EGR2	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep1	hESC +siNT Rep1	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+EGR2	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep2	hESC +siNT Rep2	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+EGR2	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep3	hESC +siNT Rep3	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+EGR2	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep1	Meso. +siNT Rep1	0.338237	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+EGR2	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep2	Meso. +siNT Rep2	0.466314051	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+EGR2	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep3	Meso. +siNT Rep3	1.355212971	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+EGR2	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep1	hESC +siELK1 Rep1	1.791519	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+EGR2	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep2	hESC +siELK1 Rep2	0.713988552	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+EGR2	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep3	hESC +siELK1 Rep3	1.698248017	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+EGR2	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep1	Meso. +siELK1 Rep1	0.609035	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+EGR2	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep2	Meso. +siELK1 Rep2	1.197622159	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+EGR2	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep3	Meso. +siELK1 Rep3	2.375099888	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+FOSL1	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep1	hESC +siNT Rep1	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+FOSL1	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep2	hESC +siNT Rep2	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+FOSL1	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep3	hESC +siNT Rep3	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+FOSL1	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep1	Meso. +siNT Rep1	0.164558	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+FOSL1	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep2	Meso. +siNT Rep2	0.075078115	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+FOSL1	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep3	Meso. +siNT Rep3	0.20013495	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+FOSL1	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep1	hESC +siELK1 Rep1	4.133126	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+FOSL1	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep2	hESC +siELK1 Rep2	1.216193654	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+FOSL1	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep3	hESC +siELK1 Rep3	2.697148101	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+FOSL1	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep1	Meso. +siELK1 Rep1	0.211779	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+FOSL1	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep2	Meso. +siELK1 Rep2	0.303332722	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+FOSL1	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep3	Meso. +siELK1 Rep3	0.821273032	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+SPARCL1	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep1	hESC +siNT Rep1	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+SPARCL1	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep2	hESC +siNT Rep2	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+SPARCL1	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep3	hESC +siNT Rep3	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+SPARCL1	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep1	Meso. +siNT Rep1	0.974025974	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+SPARCL1	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep2	Meso. +siNT Rep2	1.02173913	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+SPARCL1	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep3	Meso. +siNT Rep3	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+SPARCL1	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep1	hESC +siELK1 Rep1	2.896103896	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+SPARCL1	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep2	hESC +siELK1 Rep2	2.717391304	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+SPARCL1	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep3	hESC +siELK1 Rep3	1.13	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+SPARCL1	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep1	Meso. +siELK1 Rep1	2.519480519	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+SPARCL1	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep2	Meso. +siELK1 Rep2	1.945652174	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+SPARCL1	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep3	Meso. +siELK1 Rep3	1.67	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+B2M	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep1	hESC +siNT Rep1	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+B2M	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep2	hESC +siNT Rep2	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+B2M	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep3	hESC +siNT Rep3	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+B2M	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep1	Meso. +siNT Rep1	0.373384	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+B2M	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep2	Meso. +siNT Rep2	0.682135871	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+B2M	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep3	Meso. +siNT Rep3	0.850775116	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+B2M	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep1	hESC +siELK1 Rep1	1.87582	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+B2M	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep2	hESC +siELK1 Rep2	0.439025839	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+B2M	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep3	hESC +siELK1 Rep3	1.595427566	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+B2M	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep1	Meso. +siELK1 Rep1	0.597275	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+B2M	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep2	Meso. +siELK1 Rep2	0.511836639	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+B2M	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep3	Meso. +siELK1 Rep3	1.20851512	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+ELK1	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep1	hESC +siNT Rep1	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+ELK1	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep2	hESC +siNT Rep2	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+ELK1	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep3	hESC +siNT Rep3	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+ELK1	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep1	Meso. +siNT Rep1	0.738116	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+ELK1	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep2	Meso. +siNT Rep2	0.853342007	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+ELK1	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep3	Meso. +siNT Rep3	1.172749317	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+ELK1	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep1	hESC +siELK1 Rep1	0.504784	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+ELK1	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep2	hESC +siELK1 Rep2	0.080188944	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+ELK1	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep3	hESC +siELK1 Rep3	0.158399094	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+ELK1	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep1	Meso. +siELK1 Rep1	0.527242	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+ELK1	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep2	Meso. +siELK1 Rep2	0.168585431	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+ELK1	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep3	Meso. +siELK1 Rep3	0.18586008	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	
+BTG2	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep1	hESC +siNT Rep1	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	Values identical to ELK1 row; pending verification
+BTG2	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep2	hESC +siNT Rep2	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	Values identical to ELK1 row; pending verification
+BTG2	ELK1	PS19_Fig6_meso_hesc	hESC +siNT	Rep3	hESC +siNT Rep3	1	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	Values identical to ELK1 row; pending verification
+BTG2	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep1	Meso. +siNT Rep1	0.738116	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	Values identical to ELK1 row; pending verification
+BTG2	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep2	Meso. +siNT Rep2	0.853342007	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	Values identical to ELK1 row; pending verification
+BTG2	ELK1	PS19_Fig6_meso_hesc	Meso. +siNT	Rep3	Meso. +siNT Rep3	1.172749317	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	Values identical to ELK1 row; pending verification
+BTG2	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep1	hESC +siELK1 Rep1	0.504784	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	Values identical to ELK1 row; pending verification
+BTG2	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep2	hESC +siELK1 Rep2	0.080188944	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	Values identical to ELK1 row; pending verification
+BTG2	ELK1	PS19_Fig6_meso_hesc	hESC +siELK1	Rep3	hESC +siELK1 Rep3	0.158399094	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	Values identical to ELK1 row; pending verification
+BTG2	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep1	Meso. +siELK1 Rep1	0.527242	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	Values identical to ELK1 row; pending verification
+BTG2	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep2	Meso. +siELK1 Rep2	0.168585431	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	Values identical to ELK1 row; pending verification
+BTG2	ELK1	PS19_Fig6_meso_hesc	Meso. +siELK1	Rep3	Meso. +siELK1 Rep3	0.18586008	Fig6-RT-qPCR_ELK1KD-Meso and HESC.csv	hESC +siNT	Values identical to ELK1 row; pending verification

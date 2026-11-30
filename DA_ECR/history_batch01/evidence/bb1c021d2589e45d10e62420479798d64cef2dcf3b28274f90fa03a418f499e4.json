@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "cell": "human H1-derived mesoderm",
+    "condition_id": "siELK1_MIM",
+    "context_id": "PS19_H1_mesoderm_6B",
+    "medium": "MIM",
+    "n": "3 per condition",
+    "normalization_details": "upstream normalization not specified in CSV",
+    "object_id": "EGR1",
+    "panel": "6B",
+    "perturbation": "siELK1",
+    "processing": "author-provided relative values; one source cell per observation",
+    "quantity": "relative_mRNA_RT_qPCR",
+    "replicate_id": "Rep3",
+    "scale": "EGR1 siNT +MIM Rep1/2/3 each equals 1 in source CSV",
+    "scope": "cross_layer",
+    "source_column": "siELK1 +MIM Rep3",
+    "source_id": "PS19",
+    "source_row": "Primer=EGR1",
+    "source_table": "Fig6-RT-qPCR_ELK1KD-MIMstim.csv",
+    "source_url": "https://doi.org/10.6084/m9.figshare.7667099.v3",
+    "tf_id": "ELK1",
+    "tf_role": "perturbation_target",
+    "time_description": "15 min after switch to MIM",
+    "unit": "relative_expression",
+    "use": "RNA response check"
+  },
+  "kind": "observation",
+  "raw_value": "0.098159509",
+  "source_file": "/home/hu/DA_ECR/inputs/batch06/egr1_rna.tsv",
+  "source_line": 13,
+  "value": 0.098159509
+}

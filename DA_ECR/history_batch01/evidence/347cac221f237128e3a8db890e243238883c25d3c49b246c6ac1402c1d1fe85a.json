@@ -1,0 +1,26 @@
+{
+  "fields": {
+    "cell": "大鼠 C6",
+    "context_id": "L11_C6_4A",
+    "control": "WT ATF5，同转FLAG-p300",
+    "gene_id": "EGR1",
+    "limitation": "样本重复编号未报告；不同panel按平行实验处理",
+    "n": "未报告",
+    "panel": "4A",
+    "processing": "正文或图注方向；未数字化",
+    "readout": "anti-H3K14ac ChIP-PCR",
+    "relation": "降低",
+    "scope": "local",
+    "source_id": "L11",
+    "source_object": "ATF5_K29R",
+    "target_object": "H3K14ac_ARE",
+    "target_site": "ARE",
+    "tf_id": "ATF5",
+    "time": "未核实",
+    "use": "可作相对约束",
+    "value_status": "定性比较"
+  },
+  "kind": "relation",
+  "source_file": "/home/hu/DA_ECR/inputs/batch01/input/promoter_relations.tsv",
+  "source_line": 3
+}

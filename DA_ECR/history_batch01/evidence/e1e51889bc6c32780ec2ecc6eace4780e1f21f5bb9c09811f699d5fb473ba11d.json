@@ -1,0 +1,27 @@
+{
+  "fields": {
+    "cell": "大鼠 C6",
+    "context_id": "L11_C6_5A",
+    "control": "EGF+无抑制剂",
+    "gene_id": "EGR1",
+    "limitation": "样本重复编号未报告；不同panel按平行实验处理",
+    "n": "未报告",
+    "other_tf": "ATF5",
+    "panel": "5A",
+    "processing": "正文或图注方向；未数字化",
+    "readout": "ChIP-PCR",
+    "relation": "作者报告无明显影响",
+    "scope": "local",
+    "source_id": "L11",
+    "source_object": "PD098059_50uM",
+    "target_object": "H3K14ac_SRE",
+    "target_site": "SRE",
+    "tf_id": "ELK1",
+    "time": "EGF处理10 h；刺激组50 ng/mL",
+    "use": "可作相对约束",
+    "value_status": "定性比较"
+  },
+  "kind": "relation",
+  "source_file": "/home/hu/DA_ECR/inputs/batch01/input/paired_tf.tsv",
+  "source_line": 5
+}

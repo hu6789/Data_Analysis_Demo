@@ -1,0 +1,26 @@
+{
+  "fields": {
+    "context_id": "P24_YTL639_1s_state_audit",
+    "gal10_on": "0",
+    "gal4_detected": "0",
+    "object_id": "GAL10",
+    "processing": "joint counts of author-provided binary labels; within-trace descriptive summary",
+    "quantity": "joint_state_frame_count",
+    "sampling_interval_s": "1",
+    "scope": "local",
+    "source_member_green": "analysis/YTL639_2020_06_04__14_16_35_cellnr_1_trk_results_bg_sub_green_digital.txt",
+    "source_member_red": "analysis/YTL639_2020_06_04__14_16_35_cellnr_1_trk_results_bg_sub_red_digital.txt",
+    "source_url": "https://doi.org/10.5281/zenodo.7858747",
+    "tf_id": "GAL4",
+    "trace_id": "analysis/YTL639_2020_06_04__14_16_35_cellnr_1_trk_results_",
+    "unit": "frames",
+    "window_end": "800",
+    "window_rule": "strict interior zero-based array indices; exclude both author bounds",
+    "window_start": "150"
+  },
+  "kind": "observation",
+  "raw_value": "644",
+  "source_file": "/home/hu/DA_ECR/inputs/gal10_audit/counts.tsv",
+  "source_line": 106,
+  "value": 644.0
+}

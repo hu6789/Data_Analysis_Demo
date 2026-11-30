@@ -1,0 +1,15 @@
+{
+  "cell_id": "WT_MEF_relative_baseline",
+  "context_id": "G17_WT_MEF_timecourse",
+  "graph_id": "TPA_mark_fold_replay",
+  "initial_states": {
+    "H3K4me3": {
+      "value": 1,
+      "unit": "fold"
+    },
+    "H3K9acS10ph": {
+      "value": 1,
+      "unit": "fold"
+    }
+  }
+}

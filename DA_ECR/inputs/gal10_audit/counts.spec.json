@@ -1,0 +1,35 @@
+{
+  "kind": "observation",
+  "columns": {
+    "object_id": "object_id",
+    "tf_id": "tf_id",
+    "trace_id": "trace_id",
+    "quantity": "quantity",
+    "gal4_detected": "gal4_detected",
+    "gal10_on": "gal10_on",
+    "value": "value",
+    "window_start": "window_start",
+    "window_end": "window_end",
+    "source_member_red": "source_member_red",
+    "source_member_green": "source_member_green"
+  },
+  "metadata": {
+    "context_id": "P24_YTL639_1s_state_audit",
+    "unit": "frames",
+    "sampling_interval_s": "1",
+    "source_url": "https://doi.org/10.5281/zenodo.7858747",
+    "window_rule": "strict interior zero-based array indices; exclude both author bounds",
+    "processing": "joint counts of author-provided binary labels; within-trace descriptive summary",
+    "scope": "local"
+  },
+  "objects": [
+    {
+      "kind": "gene",
+      "field": "object_id"
+    },
+    {
+      "kind": "node",
+      "field": "tf_id"
+    }
+  ]
+}

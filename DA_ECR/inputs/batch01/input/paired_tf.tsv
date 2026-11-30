@@ -1,0 +1,7 @@
+source_id	panel	source_object	relation	target_object	gene_id	tf_id	target_site	cell	context_id	control	time	readout	n	scope	use	processing	value_status	limitation	other_tf
+L11	5A	ATF5_RNAi	作者报告无明显影响	whole_cell_pELK1	EGR1	ATF5	全细胞	大鼠 C6	L11_C6_5A	EGF+载体	EGF处理10 h；刺激组50 ng/mL	WB	未报告	local	可作相对约束	正文或图注方向；未数字化	定性比较	样本重复编号未报告；不同panel按平行实验处理	ELK1
+L11	5A	ATF5_RNAi	降低	pELK1_SRE	EGR1	ATF5	SRE	大鼠 C6	L11_C6_5A	EGF+载体	EGF处理10 h；刺激组50 ng/mL	ChIP-PCR	未报告	local	可作相对约束	正文或图注方向；未数字化	定性比较	样本重复编号未报告；不同panel按平行实验处理	ELK1
+L11	5A	PD098059_50uM	作者报告无明显影响	ATF5_acetylation	EGR1	ELK1	ATF5免疫沉淀	大鼠 C6	L11_C6_5A	EGF+无抑制剂	EGF处理10 h；刺激组50 ng/mL	Ac-K WB	未报告	local	可作相对约束	正文或图注方向；未数字化	定性比较	样本重复编号未报告；不同panel按平行实验处理	ATF5
+L11	5A	PD098059_50uM	作者报告无明显影响	H3K14ac_SRE	EGR1	ELK1	SRE	大鼠 C6	L11_C6_5A	EGF+无抑制剂	EGF处理10 h；刺激组50 ng/mL	ChIP-PCR	未报告	local	可作相对约束	正文或图注方向；未数字化	定性比较	样本重复编号未报告；不同panel按平行实验处理	ATF5
+L11	5B	ATF5_K29R	降低	pELK1_SRE	EGR1	ATF5	SRE	大鼠 C6	L11_C6_5B	EGF+WT ATF5相应对照	EGF 50 ng/mL 10 h	pELK1 ChIP-PCR	未报告	local	可作相对约束	正文或图注方向；未数字化	定性比较	样本重复编号未报告；不同panel按平行实验处理	ELK1
+L11	5B	anacardic_acid_30uM	降低	pELK1_SRE	EGR1	ATF5	SRE	大鼠 C6	L11_C6_5B	EGF+WT ATF5相应对照	EGF 50 ng/mL 10 h	pELK1 ChIP-PCR	未报告	local	可作相对约束	正文或图注方向；未数字化	定性比较	样本重复编号未报告；不同panel按平行实验处理	ELK1

@@ -1,0 +1,2 @@
+source_id	reaction_id	rate_expression	original	stoichiometry	initial_nM	species	unit	parameters	origin	scope	use	locator	context_id
+K99	K99_v10	0.01 * R_G * SOS - 0.06 * R_G_S	k10 * R_G * SOS - k10_ * R_G_S	"{""R_G"": -1, ""SOS"": -1, ""R_G_S"": 1}"	R_G=0; SOS=34; R_G_S=0	R_G=磷酸化EGFR二聚体与Grb2；SOS=游离SOS；R_G_S=受体-Grb2-SOS，不含Shc	nM/s	k10=0.01 nM^-1 s^-1; k10_=0.06 s^-1	两项均为公开模型移用；本批未拟合。	local	可作局部定量	kholodenko_demin_moehren_hoek_1999.cellml component v10	K99_hepatocyte_model

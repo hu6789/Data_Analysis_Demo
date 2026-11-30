@@ -1,0 +1,76 @@
+{
+  "cell_id": "m2_disturbed",
+  "graph_id": "m2_memory_runtime",
+  "context_id": "synthetic_test",
+  "initial_states": {
+    "X": {
+      "value": 4,
+      "unit": "nM"
+    },
+    "Y": {
+      "value": 0,
+      "unit": "nM"
+    },
+    "Z": {
+      "value": 0,
+      "unit": "nM"
+    },
+    "P": {
+      "value": 8,
+      "unit": "nM"
+    },
+    "P_G1": {
+      "value": 0,
+      "unit": "molecule"
+    },
+    "P_G2": {
+      "value": 0,
+      "unit": "molecule"
+    },
+    "R": {
+      "value": 6,
+      "unit": "molecule"
+    },
+    "A.occ": {
+      "value": 1,
+      "unit": "fraction"
+    },
+    "M": {
+      "value": 0.2,
+      "unit": "fraction"
+    }
+  },
+  "selected_half_lives": {
+    "P_decay": {
+      "value": 1,
+      "unit": "min",
+      "source": "synthetic_test"
+    },
+    "P_G1_decay": {
+      "value": 1,
+      "unit": "min",
+      "source": "synthetic_runtime_test"
+    },
+    "P_G2_decay": {
+      "value": 1,
+      "unit": "min",
+      "source": "synthetic_runtime_test"
+    }
+  },
+  "behavior_settings": {
+    "B_G1": {
+      "gene_copies": 1,
+      "tuning": {
+        "factor": 1,
+        "source": "synthetic_runtime_test"
+      }
+    },
+    "B_G2": {
+      "gene_copies": 1,
+      "tuning": {
+        "factor": 1,
+        "source": "synthetic_runtime_test"
+      }
+    }
+  }
+}

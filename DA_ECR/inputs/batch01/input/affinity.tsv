@@ -1,0 +1,2 @@
+source_id	panel	object_id	quantity	value	unit	method	context_id	use	scope
+C96	摘要	GRB2_mSOS1	equilibrium_dissociation_constant	0.4	uM	纯化蛋白；作者报告KD	C96_purified_free_partners	仅作机制/参数参考；受体未加入	local

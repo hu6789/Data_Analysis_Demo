@@ -1,0 +1,28 @@
+{
+  "kind": "observation",
+  "columns": {
+    "object_id": "object_id",
+    "context_id": "context_id",
+    "state": "state",
+    "value": "value",
+    "source_file_name": "source_file_name",
+    "source_sheet": "source_sheet",
+    "source_column": "source_column",
+    "source_row": "source_row",
+    "population_size": "population_size",
+    "statistic": "statistic"
+  },
+  "metadata": {
+    "quantity": "promoter_state_frequency_descriptive_summary",
+    "unit": "percent",
+    "source": "DOI:10.1038/s44320-025-00094-5",
+    "processing": "unweighted descriptive summary across all source promoter records",
+    "scope": "population_descriptive"
+  },
+  "objects": [
+    {
+      "kind": "node",
+      "field": "object_id"
+    }
+  ]
+}

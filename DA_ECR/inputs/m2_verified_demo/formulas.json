@@ -1,0 +1,128 @@
+[
+  {
+    "kind": "reaction_formula",
+    "fields": {
+      "reaction_id": "step_1",
+      "rate_expression": "k * X",
+      "rate_unit": "nM/min",
+      "parameter_units": {
+        "k": "min^-1"
+      },
+      "stoichiometry": {
+        "X": -1,
+        "Y": 1
+      }
+    },
+    "source": "synthetic_test"
+  },
+  {
+    "kind": "reaction_formula",
+    "fields": {
+      "reaction_id": "step_2",
+      "rate_expression": "k * Y",
+      "rate_unit": "nM/min",
+      "parameter_units": {
+        "k": "min^-1"
+      },
+      "stoichiometry": {
+        "Y": -1,
+        "Z": 1
+      }
+    },
+    "source": "synthetic_test"
+  },
+  {
+    "kind": "dynamic_gene_formula",
+    "fields": {
+      "object_id": "G1",
+      "context_id": "synthetic_test",
+      "purpose": "dynamic_transcription",
+      "bindings": [
+        {
+          "edge_id": "Z_to_G1",
+          "node_id": "Z",
+          "role": "tf_effect",
+          "state_id": "Z"
+        },
+        {
+          "edge_id": "A_to_G1",
+          "node_id": "A",
+          "role": "mark_write",
+          "state_id": "A.occ",
+          "target_site": "test_site"
+        }
+      ]
+    },
+    "plan": {
+      "gene_id": "G1",
+      "tf_effect": {
+        "gene_id": "G1",
+        "formula_id": "linear_tf_fold",
+        "tf_state_id": "Z",
+        "tf_unit": "nM",
+        "reference": 0,
+        "slope": 0.25,
+        "valid_min": 0,
+        "valid_max": 10,
+        "gene_value_unit": "initiations/(copy*min)",
+        "source": "synthetic_runtime_test"
+      },
+      "mark_write": {
+        "gene_id": "G1",
+        "formula_id": "first_order_mark_write",
+        "mark_state_id": "M",
+        "occupancy_state_id": "A.occ",
+        "write_rate_per_s": 0.011552453009332421,
+        "source": "synthetic_runtime_test"
+      },
+      "base_mapping": {
+        "gene_id": "G1",
+        "formula_id": "linear_mark_gene_base",
+        "mark_state_id": "M",
+        "reference_mark": 0,
+        "base_at_reference": 1.4,
+        "slope": 1,
+        "valid_min": 0,
+        "valid_max": 1,
+        "gene_value_unit": "initiations/(copy*min)",
+        "source": "synthetic_runtime_test"
+      }
+    }
+  },
+  {
+    "kind": "dynamic_gene_formula",
+    "fields": {
+      "object_id": "G2",
+      "context_id": "synthetic_test",
+      "purpose": "dynamic_transcription",
+      "bindings": [
+        {
+          "edge_id": "Z_to_G2",
+          "node_id": "Z",
+          "role": "tf_effect",
+          "state_id": "Z"
+        }
+      ]
+    },
+    "plan": {
+      "gene_id": "G2",
+      "fixed_base": {
+        "value": 1,
+        "gene_value_unit": "initiations/(copy*min)",
+        "source": "synthetic_runtime_test"
+      },
+      "tf_effect": {
+        "gene_id": "G2",
+        "formula_id": "linear_tf_fold",
+        "tf_state_id": "Z",
+        "tf_unit": "nM",
+        "reference": 0,
+        "slope": 0.5,
+        "valid_min": 0,
+        "valid_max": 10,
+        "gene_value_unit": "initiations/(copy*min)",
+        "source": "synthetic_runtime_test"
+      }
+    }
+  }
+]

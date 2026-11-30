@@ -1,0 +1,28 @@
+{
+  "fields": {
+    "condition": "Elk1WT TPA",
+    "context_id": "G16_TKO_MEF_WT",
+    "control": "matched 0.3% FCS baseline; empty-vector arm for rescue",
+    "n_error": "未报告于该单元格",
+    "object_id": "EGR1",
+    "perturbation": "WT",
+    "processing": "exact author normalized counts; no re-normalization",
+    "quantity": "total_RNA_normalized_reads",
+    "sample_id": "condition summary; unreported in cell",
+    "scope": "cross_layer",
+    "source": "PMID 27867007; GSE75667; Table S5 mmc6.xls",
+    "source_cell": "AC51",
+    "species_cell": "mouse TCF triple knockout MEF",
+    "tf_id": "ELK1",
+    "time": "30",
+    "time_unit": "min",
+    "transcript": "NM_007913",
+    "unit": "author-normalized reads",
+    "use": "可作相对约束；RNA输出，非绝对起始率"
+  },
+  "kind": "observation",
+  "raw_value": "23834",
+  "source_file": "/home/hu/DA_ECR/inputs/batch03/rna.tsv",
+  "source_line": 21,
+  "value": 23834.0
+}

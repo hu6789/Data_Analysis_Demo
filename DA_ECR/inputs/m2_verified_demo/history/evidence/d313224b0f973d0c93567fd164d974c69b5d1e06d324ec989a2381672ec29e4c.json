@@ -1,0 +1,36 @@
+{
+  "fields": {
+    "bindings": [
+      {
+        "edge_id": "Z_to_G2",
+        "node_id": "Z",
+        "role": "tf_effect",
+        "state_id": "Z"
+      }
+    ],
+    "context_id": "synthetic_test",
+    "object_id": "G2",
+    "purpose": "dynamic_transcription"
+  },
+  "kind": "dynamic_gene_formula",
+  "plan": {
+    "fixed_base": {
+      "gene_value_unit": "initiations/(copy*min)",
+      "source": "synthetic_runtime_test",
+      "value": 1
+    },
+    "gene_id": "G2",
+    "tf_effect": {
+      "formula_id": "linear_tf_fold",
+      "gene_id": "G2",
+      "gene_value_unit": "initiations/(copy*min)",
+      "reference": 0,
+      "slope": 0.5,
+      "source": "synthetic_runtime_test",
+      "tf_state_id": "Z",
+      "tf_unit": "nM",
+      "valid_max": 10,
+      "valid_min": 0
+    }
+  }
+}

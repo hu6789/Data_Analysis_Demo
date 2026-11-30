@@ -1,0 +1,2 @@
+reaction_id	rate_expression	stoichiometry
+H3K4me3	k * (1 + A - Y)	{"Y": 1}

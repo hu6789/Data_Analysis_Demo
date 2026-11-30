@@ -1,0 +1,26 @@
+{
+  "fields": {
+    "cell": "mouse TCF-TKO MEF",
+    "condition": "Elk-1WT; TPA 50 ng/mL at t=0",
+    "context_id": "M16_TKO_MEF_WT_50",
+    "locator": "p12 Fig4C green solid line",
+    "object_id": "EGR1",
+    "perturbation": "WT",
+    "pixel_y": "822",
+    "processing": "visual graph estimate; 1600px page: y=841 is zero, 55.5px/unit; near-zero baseline poorly resolved; selected points only",
+    "quantity": "Egr1_mRNA_over_GAPDH_graph_estimate",
+    "replicate": "no individual values; error bars not extracted",
+    "source_id": "M16",
+    "source_url": "https://discovery.ucl.ac.uk/id/eprint/10079339/1/emss-71459.pdf",
+    "tf_id": "ELK1",
+    "time": "90",
+    "time_unit": "min",
+    "unit": "Egr1/GAPDH",
+    "use": "relative kinetics; independent study"
+  },
+  "kind": "observation",
+  "raw_value": "0.34",
+  "source_file": "/home/hu/DA_ECR/inputs/batch04/egr1_qpcr.tsv",
+  "source_line": 8,
+  "value": 0.34
+}

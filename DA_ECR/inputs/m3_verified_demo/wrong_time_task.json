@@ -1,0 +1,107 @@
+{
+  "task_id": "m2_trace_check_control",
+  "observations": [
+    {
+      "id": "Z",
+      "layer": "node",
+      "context_id": "synthetic_test",
+      "quantity": "state_amount",
+      "unit": "nM",
+      "value": 4,
+      "window_s": [
+        90,
+        90
+      ],
+      "selector": {
+        "phase": "end_state",
+        "state_id": "Z",
+        "tick": 2
+      },
+      "absolute_tolerance": 1e-09,
+      "source": "independent_teaching_expectation"
+    },
+    {
+      "id": "G1",
+      "layer": "gene",
+      "context_id": "synthetic_test",
+      "quantity": "gene_output",
+      "unit": "initiations/(copy*min)",
+      "value": 4.4,
+      "window_s": [
+        60,
+        120
+      ],
+      "selector": {
+        "phase": "gene_output",
+        "gene_id": "G1",
+        "tick": 2
+      },
+      "absolute_tolerance": 1e-09,
+      "source": "independent_teaching_expectation"
+    },
+    {
+      "id": "request",
+      "layer": "behavior",
+      "context_id": "synthetic_test",
+      "quantity": "requested_initiations",
+      "unit": "initiations",
+      "value": 7.4,
+      "window_s": [
+        60,
+        120
+      ],
+      "selector": {
+        "phase": "behavior_total",
+        "field": "requested_initiations",
+        "tick": 2
+      },
+      "absolute_tolerance": 1e-09,
+      "source": "independent_teaching_expectation"
+    },
+    {
+      "id": "actual",
+      "layer": "behavior",
+      "context_id": "synthetic_test",
+      "quantity": "actual_initiations",
+      "unit": "initiations",
+      "value": 1,
+      "window_s": [
+        60,
+        120
+      ],
+      "selector": {
+        "phase": "behavior_total",
+        "field": "actual_initiations",
+        "tick": 2
+      },
+      "absolute_tolerance": 1e-09,
+      "source": "independent_teaching_expectation"
+    },
+    {
+      "id": "product",
+      "layer": "end_state",
+      "context_id": "synthetic_test",
+      "quantity": "state_amount",
+      "unit": "molecule",
+      "value": 2.0945945945945947,
+      "window_s": [
+        120,
+        120
+      ],
+      "selector": {
+        "phase": "end_state",
+        "state_id": "P_G1",
+        "tick": 2
+      },
+      "absolute_tolerance": 1e-09,
+      "source": "independent_teaching_expectation"
+    }
+  ],
+  "trace_candidates": [
+    {
+      "id": "control",
+      "model_dir": "/tmp/da_m2_memory_hw0ab1bx/control/model",
+      "trace_path": "/tmp/da_m2_memory_hw0ab1bx/control_trace.json"
+    }
+  ]
+}

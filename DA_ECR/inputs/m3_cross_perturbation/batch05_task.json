@@ -1,0 +1,30 @@
+{
+  "task_id": "batch05_cross_observations",
+  "main_tf": "ELK1",
+  "secondary_tfs": [
+    "SRF"
+  ],
+  "main_gene": "EGR1",
+  "secondary_genes": [
+    "EGR2"
+  ],
+  "quantity": "promoter_ChIP_qPCR_percent_input",
+  "unit": "percent_input",
+  "source_directory": "batch05",
+  "panels": [
+    {
+      "panel": "4C",
+      "context_id": "PS19_H1_mesoderm_4C",
+      "control": "siNT",
+      "treated": "siSRF",
+      "perturbation_target": "SRF"
+    },
+    {
+      "panel": "4D",
+      "context_id": "PS19_H1_mesoderm_4D",
+      "control": "siNT",
+      "treated": "siELK1",
+      "perturbation_target": "ELK1"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "observation",
+  "columns": {
+    "condition_id": "condition_id",
+    "perturbation": "perturbation",
+    "medium": "medium",
+    "replicate_id": "replicate_id",
+    "time_description": "time_description",
+    "source_column": "source_column",
+    "value": "value"
+  },
+  "metadata": {
+    "object_id": "EGR1",
+    "tf_id": "ELK1",
+    "tf_role": "perturbation_target",
+    "context_id": "PS19_H1_mesoderm_6B",
+    "cell": "human H1-derived mesoderm",
+    "quantity": "relative_mRNA_RT_qPCR",
+    "unit": "relative_expression",
+    "scale": "EGR1 siNT +MIM Rep1/2/3 each equals 1 in source CSV",
+    "normalization_details": "upstream normalization not specified in CSV",
+    "source_id": "PS19",
+    "source_url": "https://doi.org/10.6084/m9.figshare.7667099.v3",
+    "source_table": "Fig6-RT-qPCR_ELK1KD-MIMstim.csv",
+    "source_row": "Primer=EGR1",
+    "panel": "6B",
+    "n": "3 per condition",
+    "processing": "author-provided relative values; one source cell per observation",
+    "scope": "cross_layer",
+    "use": "RNA response check"
+  },
+  "objects": [
+    {
+      "kind": "gene",
+      "field": "object_id"
+    },
+    {
+      "kind": "node",
+      "field": "tf_id"
+    }
+  ]
+}

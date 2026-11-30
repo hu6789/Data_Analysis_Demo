@@ -1,0 +1,29 @@
+{
+  "kind": "observation",
+  "columns": {
+    "object_id": "object_id",
+    "state": "state",
+    "value": "value",
+    "source_row": "source_row",
+    "source_column": "source_column",
+    "transcript_id": "transcript_id"
+  },
+  "metadata": {
+    "context_id": "K25_mouse_TKO_mESC_EV1",
+    "cohort_id": "K25_mouse_TKO_mESC_EV1",
+    "quantity": "promoter_state_frequency_SMF",
+    "unit": "percent",
+    "source": "DOI:10.1038/s44320-025-00094-5",
+    "source_file_name": "44320_2025_94_MOESM5_ESM.xlsx",
+    "source_sheet": "Dataset EV1",
+    "cell": "TKO mouse embryonic stem cells",
+    "processing": "author-provided promoter state frequency; no numerical conversion",
+    "scope": "population_descriptive"
+  },
+  "objects": [
+    {
+      "kind": "gene",
+      "field": "object_id"
+    }
+  ]
+}

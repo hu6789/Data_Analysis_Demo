@@ -1,0 +1,247 @@
+{
+  "task_id": "m2_trace_check_control",
+  "status": "distinguished_among_candidates",
+  "viable_candidates": [
+    "control"
+  ],
+  "candidates": [
+    {
+      "candidate_id": "control",
+      "model_version": "fcf06be98374604d703fd26fd78d86bd3d0c07ce23cbb88966341abb2d48eae6",
+      "artifacts": {
+        "model": {
+          "path": "/tmp/da_m2_memory_hw0ab1bx/control/model/assembled.json",
+          "sha256": "fcf06be98374604d703fd26fd78d86bd3d0c07ce23cbb88966341abb2d48eae6"
+        },
+        "cell": {
+          "path": "/tmp/da_m2_memory_hw0ab1bx/control/model/cell.json",
+          "sha256": "4ca90b2401d0963c8d9cd21f1fc89f358921df8a7317c5f3675935dc21048ef3"
+        },
+        "trace": {
+          "path": "/tmp/da_m2_memory_hw0ab1bx/control_trace.json",
+          "sha256": "cb9b0f962a39214715ca19e4fe72ffe2217a9754361f574d933e0d88f0c99d70"
+        }
+      },
+      "status": "consistent",
+      "mismatches": [],
+      "gaps": [],
+      "checks": [
+        {
+          "observation_id": "Z",
+          "layer": "node",
+          "observation": {
+            "id": "Z",
+            "layer": "node",
+            "context_id": "synthetic_test",
+            "quantity": "state_amount",
+            "unit": "nM",
+            "value": 4,
+            "window_s": [
+              120,
+              120
+            ],
+            "selector": {
+              "phase": "end_state",
+              "state_id": "Z",
+              "tick": 2
+            },
+            "absolute_tolerance": 1e-09,
+            "source": "independent_teaching_expectation"
+          },
+          "prediction": {
+            "value": 4.0,
+            "unit": "nM",
+            "quantity": "state_amount",
+            "window_s": [
+              120.0,
+              120.0
+            ],
+            "context_id": "synthetic_test",
+            "selector": {
+              "phase": "end_state",
+              "state_id": "Z",
+              "tick": 2
+            },
+            "trace_sha256": "cb9b0f962a39214715ca19e4fe72ffe2217a9754361f574d933e0d88f0c99d70"
+          },
+          "residual": 0.0,
+          "absolute_error": 0.0,
+          "absolute_tolerance": 1e-09,
+          "status": "consistent"
+        },
+        {
+          "observation_id": "G1",
+          "layer": "gene",
+          "observation": {
+            "id": "G1",
+            "layer": "gene",
+            "context_id": "synthetic_test",
+            "quantity": "gene_output",
+            "unit": "initiations/(copy*min)",
+            "value": 4.4,
+            "window_s": [
+              60,
+              120
+            ],
+            "selector": {
+              "phase": "gene_output",
+              "gene_id": "G1",
+              "tick": 2
+            },
+            "absolute_tolerance": 1e-09,
+            "source": "independent_teaching_expectation"
+          },
+          "prediction": {
+            "value": 4.4,
+            "unit": "initiations/(copy*min)",
+            "quantity": "gene_output",
+            "window_s": [
+              60.0,
+              120.0
+            ],
+            "context_id": "synthetic_test",
+            "selector": {
+              "phase": "gene_output",
+              "gene_id": "G1",
+              "tick": 2
+            },
+            "trace_sha256": "cb9b0f962a39214715ca19e4fe72ffe2217a9754361f574d933e0d88f0c99d70"
+          },
+          "residual": 0.0,
+          "absolute_error": 0.0,
+          "absolute_tolerance": 1e-09,
+          "status": "consistent"
+        },
+        {
+          "observation_id": "request",
+          "layer": "behavior",
+          "observation": {
+            "id": "request",
+            "layer": "behavior",
+            "context_id": "synthetic_test",
+            "quantity": "requested_initiations",
+            "unit": "initiations",
+            "value": 7.4,
+            "window_s": [
+              60,
+              120
+            ],
+            "selector": {
+              "phase": "behavior_total",
+              "field": "requested_initiations",
+              "tick": 2
+            },
+            "absolute_tolerance": 1e-09,
+            "source": "independent_teaching_expectation"
+          },
+          "prediction": {
+            "value": 7.4,
+            "unit": "initiations",
+            "quantity": "requested_initiations",
+            "window_s": [
+              60.0,
+              120.0
+            ],
+            "context_id": "synthetic_test",
+            "selector": {
+              "phase": "behavior_total",
+              "field": "requested_initiations",
+              "tick": 2
+            },
+            "trace_sha256": "cb9b0f962a39214715ca19e4fe72ffe2217a9754361f574d933e0d88f0c99d70"
+          },
+          "residual": 0.0,
+          "absolute_error": 0.0,
+          "absolute_tolerance": 1e-09,
+          "status": "consistent"
+        },
+        {
+          "observation_id": "actual",
+          "layer": "behavior",
+          "observation": {
+            "id": "actual",
+            "layer": "behavior",
+            "context_id": "synthetic_test",
+            "quantity": "actual_initiations",
+            "unit": "initiations",
+            "value": 1,
+            "window_s": [
+              60,
+              120
+            ],
+            "selector": {
+              "phase": "behavior_total",
+              "field": "actual_initiations",
+              "tick": 2
+            },
+            "absolute_tolerance": 1e-09,
+            "source": "independent_teaching_expectation"
+          },
+          "prediction": {
+            "value": 0.9999999999999999,
+            "unit": "initiations",
+            "quantity": "actual_initiations",
+            "window_s": [
+              60.0,
+              120.0
+            ],
+            "context_id": "synthetic_test",
+            "selector": {
+              "phase": "behavior_total",
+              "field": "actual_initiations",
+              "tick": 2
+            },
+            "trace_sha256": "cb9b0f962a39214715ca19e4fe72ffe2217a9754361f574d933e0d88f0c99d70"
+          },
+          "residual": 1.1102230246251565e-16,
+          "absolute_error": 1.1102230246251565e-16,
+          "absolute_tolerance": 1e-09,
+          "status": "consistent"
+        },
+        {
+          "observation_id": "product",
+          "layer": "end_state",
+          "observation": {
+            "id": "product",
+            "layer": "end_state",
+            "context_id": "synthetic_test",
+            "quantity": "state_amount",
+            "unit": "molecule",
+            "value": 2.0945945945945947,
+            "window_s": [
+              120,
+              120
+            ],
+            "selector": {
+              "phase": "end_state",
+              "state_id": "P_G1",
+              "tick": 2
+            },
+            "absolute_tolerance": 1e-09,
+            "source": "independent_teaching_expectation"
+          },
+          "prediction": {
+            "value": 2.0945945945945947,
+            "unit": "molecule",
+            "quantity": "state_amount",
+            "window_s": [
+              120.0,
+              120.0
+            ],
+            "context_id": "synthetic_test",
+            "selector": {
+              "phase": "end_state",
+              "state_id": "P_G1",
+              "tick": 2
+            },
+            "trace_sha256": "cb9b0f962a39214715ca19e4fe72ffe2217a9754361f574d933e0d88f0c99d70"
+          },
+          "residual": 0.0,
+          "absolute_error": 0.0,
+          "absolute_tolerance": 1e-09,
+          "status": "consistent"
+        }
+      ]
+    }
+  ]
+}
