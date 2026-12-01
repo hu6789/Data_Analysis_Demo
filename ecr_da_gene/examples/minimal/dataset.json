@@ -1,0 +1,146 @@
+{
+  "dataset_id": "minimal_01",
+  "source": "Hand-written synthetic fixtures; CRE1 assigned to Gene1 by fixture design.",
+  "tables": [
+    {
+      "id": "smf_counts",
+      "file": "smf_counts.csv",
+      "method": "synthetic SMF",
+      "objects": {
+        "gene": "Gene1",
+        "cre": "CRE1",
+        "tf": "TF1"
+      },
+      "background": "synthetic system 1",
+      "identity_columns": {
+        "sample": "sample",
+        "condition": "condition",
+        "replicate": "replicate"
+      },
+      "outputs": [
+        {
+          "quantity": "occupancy_fraction",
+          "columns": {
+            "numerator": "occupied",
+            "denominator": "classifiable"
+          },
+          "unit_or_scale": "fraction",
+          "normalization": "all classifiable CRE1 copies",
+          "destinations": [
+            "E1_occupancy"
+          ],
+          "time": {
+            "point": "minute"
+          },
+          "time_unit": "min",
+          "denominator_definition": "all classifiable CRE1 copies"
+        },
+        {
+          "quantity": "accessible_fraction",
+          "columns": {
+            "numerator": "open",
+            "denominator": "classifiable"
+          },
+          "unit_or_scale": "fraction",
+          "normalization": "all classifiable CRE1 copies",
+          "destinations": [
+            "E1_state",
+            "E3_state",
+            "M3_initial_state"
+          ],
+          "time": {
+            "point": "minute"
+          },
+          "time_unit": "min",
+          "denominator_definition": "all classifiable CRE1 copies"
+        }
+      ]
+    },
+    {
+      "id": "mark_signal",
+      "file": "mark_signal.csv",
+      "method": "synthetic histone ChIP",
+      "objects": {
+        "gene": "Gene1",
+        "cre": "CRE1",
+        "mark": "H3K27ac"
+      },
+      "background": "synthetic system 1",
+      "identity_columns": {
+        "sample": "sample",
+        "condition": "condition",
+        "replicate": "replicate"
+      },
+      "outputs": [
+        {
+          "quantity": "mark_signal",
+          "columns": {
+            "value": "h3k27ac"
+          },
+          "unit_or_scale": "relative enrichment",
+          "normalization": "reference sample mean = 1",
+          "destinations": [
+            "E1_state",
+            "E3_state",
+            "M3_initial_state"
+          ],
+          "time": {
+            "point": "minute"
+          },
+          "time_unit": "min"
+        }
+      ]
+    },
+    {
+      "id": "nascent_window",
+      "file": "nascent_window.csv",
+      "method": "paired opening and synthetic RNA pulse",
+      "objects": {
+        "gene": "Gene1",
+        "cre": "CRE1"
+      },
+      "background": "synthetic system 1",
+      "identity_columns": {
+        "sample": "sample",
+        "condition": "condition",
+        "replicate": "replicate"
+      },
+      "outputs": [
+        {
+          "quantity": "accessible_fraction",
+          "columns": {
+            "value": "open_fraction"
+          },
+          "unit_or_scale": "fraction",
+          "normalization": "all classifiable CRE1 copies",
+          "destinations": [
+            "E1_state",
+            "E3_state",
+            "M3_initial_state"
+          ],
+          "time": {
+            "point": "start"
+          },
+          "time_unit": "min"
+        },
+        {
+          "quantity": "rna_produced",
+          "columns": {
+            "value": "produced"
+          },
+          "unit_or_scale": "new transcripts per gene copy",
+          "normalization": "per gene copy",
+          "destinations": [
+            "E3_output",
+            "challenge"
+          ],
+          "time": {
+            "start": "start",
+            "end": "end"
+          },
+          "time_unit": "min"
+        }
+      ]
+    }
+  ]
+}

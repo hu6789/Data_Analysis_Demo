@@ -1,0 +1,371 @@
+{
+  "accno" : "E-MTAB-15014",
+  "attributes" : [ {
+    "name" : "Title",
+    "value" : "Bait-capture based single molecule footprinting of Sox2 degron mESC line"
+  }, {
+    "name" : "ReleaseDate",
+    "value" : "2026-01-26"
+  }, {
+    "name" : "RootPath",
+    "value" : "E-MTAB-15014"
+  }, {
+    "name" : "AttachTo",
+    "value" : "ArrayExpress"
+  } ],
+  "section" : {
+    "accno" : "s-E-MTAB-15014",
+    "type" : "Study",
+    "attributes" : [ {
+      "name" : "Title",
+      "value" : "Bait-capture based single molecule footprinting of Sox2 degron mESC line"
+    }, {
+      "name" : "ReleaseDate",
+      "value" : "2026-01-26"
+    }, {
+      "name" : "Study type",
+      "value" : "Bisulfite-seq",
+      "valqual" : [ {
+        "name" : "Ontology",
+        "value" : "EFO"
+      }, {
+        "name" : "TermId",
+        "value" : "EFO_0003753"
+      } ]
+    }, {
+      "name" : "Organism",
+      "value" : "Mus musculus"
+    }, {
+      "name" : "Description",
+      "value" : "Bait-capture based Single Molecule Footprinting (SMF) data. SMF data is obtained by treating extracted nuclei with a GpC and a CpG methyltransferase, where binding of proteins on DNA, e.g. nucleosomes and transcription factors (TFs), leave behind unmethylated cytosines as footprints. Data in this experiment comprises SMF data obtained from a previously reported Sox2 degron mESC line (see PMID: 33318687). Sequencing libraries were prepared using Agilent Sure-Select Mouse Methyl-Seq kit, enriching the sample for cis-regulatory regions of the mouse genome prior to library preparation. Thus, these data contain high coverage accessibility information at regulatory loci in different cell types."
+    } ],
+    "links" : [ [ {
+      "url" : "ERP171322",
+      "attributes" : [ {
+        "name" : "Type",
+        "value" : "ENA"
+      } ]
+    } ] ],
+    "subsections" : [ [ {
+      "accno" : "P-MTAB-152401",
+      "type" : "Protocols",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "P-MTAB-152401"
+      }, {
+        "name" : "Type",
+        "value" : "sample collection protocol",
+        "valqual" : [ {
+          "name" : "Ontology",
+          "value" : "EFO"
+        }, {
+          "name" : "TermId",
+          "value" : "EFO_0005518"
+        } ]
+      }, {
+        "name" : "Description",
+        "value" : "Sox2 degron mESC lines (PMID: 33318687) were cultured on 0.2% gelatin-coated plates in ES medium (DMEM, supplemented with 15% Fetal Bovine Serum (FBS), LIF, 2-Mercaptoethanol, 2 mM L-Glutamine and 1x non-essential amino acids) at 37C and 5% CO2. Medium was changed daily and cells were split every second day."
+      }, {
+        "name" : "Hardware"
+      } ]
+    }, {
+      "accno" : "P-MTAB-152402",
+      "type" : "Protocols",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "P-MTAB-152402"
+      }, {
+        "name" : "Type",
+        "value" : "nucleic acid extraction protocol",
+        "valqual" : [ {
+          "name" : "Ontology",
+          "value" : "EFO"
+        }, {
+          "name" : "TermId",
+          "value" : "EFO_0002944"
+        } ]
+      }, {
+        "name" : "Description",
+        "value" : "Genome-wide data was obtained using Agilent SureSelectXT Mouse Methyl-Seq Kit. The library preparations, for the genome-wide data, were performed according to the SureSelect XT Mouse Methyl-Seq Kit Enrichment System for Illumina Multiplexed Sequencing Library protocol (Agilent Technologies, Santa Clara CA, Version E0, April 2018). A total of 3 microg of footprinted DNA was used as input for bait capture, according to the company's specifications. (# 5190-4836). DNA was first sonicated using a Covaris S220 sonicator  to obtain products of 200-300 bp. DNA was then end-repaired, A-tailed and ligated with methylated adapters to create a pre-capture DNA library. Adapter-ligated libraries were purified using (0.65X) AMPure XP beads then quality and quantity of libraries were determined by bioanalyzer using DNA high sensitivity chip (Agilent). Next, 350 nanog of each library was hybridized with the SureSelect  Mouse methyl-seq capture library at 65 C for 16 hours. Hybridized products were purified by capture with Dynabeads MyOne Streptavidin T1 magnetic beads and then subjected to bisulfite conversion using EZ DNA Methylation- Gold Kit kit according to manufacturer's protocol. As described in manufacturer's protocol (Agilent SureSelectXT Mouse Methyl-Seq Kit), bisulfite converted libraries were PCR-amplifed for 8 cycles with supplied universal primers and purified using AMPure XP beads. Captured libraries were indexed by PCR for another 6 cycles, using supplied indexes to generate a multiplexed library. High quality libraries were identified with an Agilent bioanalyzer using DNA high sensitivity chip and then pooled for sequencing. Supplied primers and recommended amplification parameters of the manufacturer were used throughout library preparation."
+      }, {
+        "name" : "Hardware"
+      } ]
+    }, {
+      "accno" : "P-MTAB-152403",
+      "type" : "Protocols",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "P-MTAB-152403"
+      }, {
+        "name" : "Type",
+        "value" : "nucleic acid library construction protocol",
+        "valqual" : [ {
+          "name" : "Ontology",
+          "value" : "EFO"
+        }, {
+          "name" : "TermId",
+          "value" : "EFO_0004184"
+        } ]
+      }, {
+        "name" : "Description",
+        "value" : "Genome-wide data was obtained using Agilent SureSelectXT Mouse Methyl-Seq Kit. The library preparations, for the genome-wide data, were performed according to the SureSelect XT Mouse Methyl-Seq Kit Enrichment System for Illumina Multiplexed Sequencing Library protocol (Agilent Technologies, Santa Clara CA, Version E0, April 2018). A total of 3 microg of footprinted DNA was used as input for bait capture, according to the company's specifications. (# 5190-4836). DNA was first sonicated using a Covaris S220 sonicator  to obtain products of 200-300 bp. DNA was then end-repaired, A-tailed and ligated with methylated adapters to create a pre-capture DNA library. Adapter-ligated libraries were purified using (0.65X) AMPure XP beads then quality and quantity of libraries were determined by bioanalyzer using DNA high sensitivity chip (Agilent). Next, 350 nanog of each library was hybridized with the SureSelect  Mouse methyl-seq capture library at 65 C for 16 hours. Hybridized products were purified by capture with Dynabeads MyOne Streptavidin T1 magnetic beads and then subjected to bisulfite conversion using EZ DNA Methylation- Gold Kit kit according to manufacturer's protocol. As described in manufacturer's protocol (Agilent SureSelectXT Mouse Methyl-Seq Kit), bisulfite converted libraries were PCR-amplifed for 8 cycles with supplied universal primers and purified using AMPure XP beads. Captured libraries were indexed by PCR for another 6 cycles, using supplied indexes to generate a multiplexed library. High quality libraries were identified with an Agilent bioanalyzer using DNA high sensitivity chip and then pooled for sequencing. Supplied primers and recommended amplification parameters of the manufacturer were used throughout library preparation."
+      }, {
+        "name" : "Hardware"
+      } ]
+    }, {
+      "accno" : "P-MTAB-152404",
+      "type" : "Protocols",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "P-MTAB-152404"
+      }, {
+        "name" : "Type",
+        "value" : "nucleic acid sequencing protocol",
+        "valqual" : [ {
+          "name" : "Ontology",
+          "value" : "EFO"
+        }, {
+          "name" : "TermId",
+          "value" : "EFO_0004170"
+        } ]
+      }, {
+        "name" : "Description",
+        "value" : "Paired-end Sequencing performed on Illumina NextSeq 2000"
+      }, {
+        "name" : "Hardware",
+        "value" : "NextSeq 2000"
+      } ]
+    }, {
+      "accno" : "P-MTAB-152405",
+      "type" : "Protocols",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "P-MTAB-152405"
+      }, {
+        "name" : "Type",
+        "value" : "nucleic acid sequencing protocol",
+        "valqual" : [ {
+          "name" : "Ontology",
+          "value" : "EFO"
+        }, {
+          "name" : "TermId",
+          "value" : "EFO_0004170"
+        } ]
+      }, {
+        "name" : "Description",
+        "value" : "Paired-end Sequencing performed on AVITI (8-163-163 run mode, CloudbreakFS chemistry)"
+      }, {
+        "name" : "Hardware",
+        "value" : "Element AVITI"
+      } ]
+    } ], {
+      "type" : "Author",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "charles girardot"
+      }, {
+        "name" : "Email",
+        "value" : "girardot@embl.de"
+      }, {
+        "name" : "Role",
+        "value" : "submitter"
+      }, {
+        "name" : "affiliation",
+        "value" : "o1",
+        "reference" : true
+      } ]
+    }, {
+      "type" : "Author",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "Guido Barzaghi"
+      }, {
+        "name" : "Email",
+        "value" : "guido.barzaghi@embl.de"
+      }, {
+        "name" : "Role",
+        "value" : "data analyst;investigator"
+      }, {
+        "name" : "affiliation",
+        "value" : "o2",
+        "reference" : true
+      } ]
+    }, {
+      "type" : "Author",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "Arnaud Krebs"
+      }, {
+        "name" : "Email",
+        "value" : "arnaud.krebs@embl.de"
+      }, {
+        "name" : "Role",
+        "value" : "investigator"
+      }, {
+        "name" : "affiliation",
+        "value" : "o3",
+        "reference" : true
+      } ]
+    }, {
+      "accno" : "o1",
+      "type" : "Organization",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "European Molecular Biology Laboratory (EMBL)"
+      }, {
+        "name" : "Address",
+        "value" : "Meyerhofstraße 1,  69117 Heidelberg, Germany"
+      } ]
+    }, {
+      "accno" : "o2",
+      "type" : "Organization",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "European Molecular Biology Laboratory (EMBL)"
+      }, {
+        "name" : "Address",
+        "value" : "Meyerhofstraße 1,  69117 Heidelberg, Germany"
+      } ]
+    }, {
+      "accno" : "o3",
+      "type" : "Organization",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "European Molecular Biology Laboratory (EMBL)"
+      }, {
+        "name" : "Address",
+        "value" : "Meyerhofstraße 1,  69117 Heidelberg, Germany"
+      } ]
+    }, {
+      "accno" : "s-samples-factors-E-MTAB-15014",
+      "type" : "Samples",
+      "attributes" : [ {
+        "name" : "Sample count",
+        "value" : "7"
+      }, {
+        "name" : "Experimental Designs",
+        "value" : "compound treatment design",
+        "valqual" : [ {
+          "name" : "Ontology",
+          "value" : "EFO"
+        }, {
+          "name" : "TermId",
+          "value" : "EFO_0001755"
+        } ]
+      }, {
+        "name" : "Experimental Factors",
+        "value" : "compound",
+        "valqual" : [ {
+          "name" : "TermName",
+          "value" : "compound"
+        } ]
+      }, {
+        "name" : "Experimental Factors",
+        "value" : "dose",
+        "valqual" : [ {
+          "name" : "TermName",
+          "value" : "dose"
+        } ]
+      } ],
+      "subsections" : [ {
+        "accno" : "exp_factor-E-MTAB-15014",
+        "type" : "Experimental Factors",
+        "attributes" : [ {
+          "name" : "Compound",
+          "value" : "dTAG ; Sigma, SML2601-5MG"
+        }, {
+          "name" : "Dose",
+          "value" : "500"
+        } ]
+      }, {
+        "accno" : "source_chars-E-MTAB-15014",
+        "type" : "Source Characteristics",
+        "attributes" : [ {
+          "name" : "Organism",
+          "value" : "Mus musculus"
+        }, {
+          "name" : "Developmental stage",
+          "value" : "embryo"
+        }, {
+          "name" : "Cell line",
+          "value" : "Sox2 degron"
+        }, {
+          "name" : "Genotype",
+          "value" : "SOX2‐FKBP"
+        }, {
+          "name" : "Organism part",
+          "value" : "embryonic tissue"
+        }, {
+          "name" : "Cell type",
+          "value" : "embryonic stem cell"
+        } ]
+      } ]
+    }, {
+      "accno" : "s-assays-data-E-MTAB-15014",
+      "type" : "Assays and Data",
+      "attributes" : [ {
+        "name" : "Assay count",
+        "value" : "7"
+      }, {
+        "name" : "Technology",
+        "value" : "Sequencing assay"
+      }, {
+        "name" : "Assay by Molecule",
+        "value" : "DNA assay"
+      } ],
+      "subsections" : [ {
+        "accno" : "mt-E-MTAB-15014",
+        "type" : "MAGE-TAB Files",
+        "files" : [ [ {
+          "path" : "E-MTAB-15014.idf.txt",
+          "size" : 7335,
+          "attributes" : [ {
+            "name" : "Type",
+            "value" : "IDF File"
+          }, {
+            "name" : "Format",
+            "value" : "tab-delimited text"
+          }, {
+            "name" : "Description",
+            "value" : "Investigation Design Format (IDF)"
+          } ],
+          "type" : "file"
+        }, {
+          "path" : "E-MTAB-15014.sdrf.txt",
+          "size" : 8298,
+          "attributes" : [ {
+            "name" : "Type",
+            "value" : "SDRF File"
+          }, {
+            "name" : "Format",
+            "value" : "tab-delimited text"
+          }, {
+            "name" : "Description",
+            "value" : "Sample and Data Relationship Format (SDRF)"
+          } ],
+          "type" : "file"
+        } ] ]
+      } ]
+    }, {
+      "accno" : "score-E-MTAB-15014",
+      "type" : "MINSEQE Score",
+      "attributes" : [ {
+        "name" : "Exp. Design",
+        "value" : "*"
+      }, {
+        "name" : "Protocols",
+        "value" : "*"
+      }, {
+        "name" : "Variables",
+        "value" : "-"
+      }, {
+        "name" : "Processed",
+        "value" : "-"
+      }, {
+        "name" : "Raw",
+        "value" : "*"
+      } ]
+    } ]
+  },
+  "type" : "submission"
+}

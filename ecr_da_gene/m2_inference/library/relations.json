@@ -1,0 +1,49 @@
+{
+  "E1_demo": {
+    "objects": {
+      "gene": "Gene1",
+      "cre": "CRE1"
+    },
+    "background": "synthetic system 1",
+    "stage": "E1",
+    "inputs": {
+      "state": {
+        "quantity": "accessible_fraction",
+        "unit_or_scale": "fraction",
+        "normalization": "all classifiable CRE1 copies",
+        "route": "E1_state"
+      },
+      "occupancy": {
+        "quantity": "occupancy_fraction",
+        "unit_or_scale": "fraction",
+        "normalization": "all classifiable CRE1 copies",
+        "route": "E1_occupancy",
+        "objects": {
+          "tf": "TF1"
+        }
+      }
+    }
+  },
+  "E3_demo": {
+    "objects": {
+      "gene": "Gene1",
+      "cre": "CRE1"
+    },
+    "background": "synthetic system 1",
+    "stage": "E3",
+    "inputs": {
+      "state": {
+        "quantity": "accessible_fraction",
+        "unit_or_scale": "fraction",
+        "normalization": "all classifiable CRE1 copies",
+        "route": "E3_state"
+      },
+      "rna": {
+        "quantity": "rna_produced",
+        "unit_or_scale": "new transcripts per gene copy",
+        "normalization": "per gene copy",
+        "route": "E3_output"
+      }
+    }
+  }
+}

@@ -1,2 +1,0 @@
-reaction_id	rate_expression	stoichiometry
-H3K9acS10ph	k * (1 + A - Y)	{"Y": 1}

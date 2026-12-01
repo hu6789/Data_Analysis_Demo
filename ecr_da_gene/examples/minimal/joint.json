@@ -1,0 +1,10 @@
+{
+  "unit": "new transcripts per copy per tick",
+  "source": "synthetic hand-calculation",
+  "shared_U": "same baseline in both conditions",
+  "factors": ["TF1", "TF2"],
+  "conditions": [
+    {"condition": "control", "Y": 10, "R": 1, "active": []},
+    {"condition": "both", "Y": 11, "R": 1, "active": ["TF1", "TF2"]}
+  ]
+}

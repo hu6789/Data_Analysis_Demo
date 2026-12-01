@@ -1,0 +1,6 @@
+{
+  "background": "synthetic system 1", "objects": {"gene":"Gene1","cre":"CRE1"},
+  "condition":"exposed","tick_seconds":60,"duration_ticks":{"E1":10,"E3":10},
+  "state_scale":{"quantity":"accessible_fraction","unit_or_scale":"fraction","normalization":"all classifiable CRE1 copies"},
+  "occupancy":0.3,"initial_state":0.3,"D":{"kind":"reference","value":1},"R":{"kind":"reference","value":1}
+}

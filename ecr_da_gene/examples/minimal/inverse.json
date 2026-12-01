@@ -1,0 +1,15 @@
+{
+  "formula_version": "gene_fraction_demo_v1",
+  "Y": {
+    "kind": "known",
+    "value": 8.8
+  },
+  "D": {
+    "kind": "known",
+    "value": 1.1
+  },
+  "R": {
+    "kind": "known",
+    "value": 0.8
+  }
+}

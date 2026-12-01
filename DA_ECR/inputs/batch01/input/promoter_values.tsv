@@ -1,6 +1,0 @@
-source_id	panel	gene_id	tf_id	object_id	quantity	value	unit	cell	condition	denominator	n	error	use	scope	qualifier	lower	upper	method	target_site
-L11	4B	EGR1	ATF5	EGR1	H3K14ac_ChIP_reference_anchor	100	relative %	大鼠 C6	WT ATF5；撤血清24 h	ATF5组内源ARE	3	SEM	仅为作者设定的分母，不能拟合标记比例	local	未报告	未报告	未报告	未报告	未报告
-L11	4C	EGR1	ATF5	EGR1	H3K14ac_ChIP_reference_anchor	100	relative %	人 HEK293	WT报告构建+WT ATF5；撤血清24 h	同组报告构建ARE	3	SEM	仅为作者设定的分母，不能拟合标记比例	local	未报告	未报告	未报告	未报告	未报告
-L11	3D	EGR1	ATF5	EGR1	promoter_response_reported_range		fold	大鼠 C6	WT ATF5	正文相对基线；向量定义待按图复核	3	SEM	可作相对约束；正文讨论reporter，图注称Egr-1 qPCR；模板身份待核。value 留空，界限禁止作点值。	cross_layer	interval	4	5	未报告	未报告
-L11	3D	EGR1	ATF5	EGR1	promoter_response_reported_range		fold	大鼠 C6	WT ATF5+p300	正文相对基线；向量定义待按图复核	3	SEM	可作相对约束；正文讨论reporter，图注称Egr-1 qPCR；模板身份待核。value 留空，界限禁止作点值。	cross_layer	strict_lower_bound	20		未报告	未报告
-G11	3B lanes 4/5	EGR1	ELK1	EGR1	total_ELK1_promoter_ChIP_fold	6	fold	人 PC3	EGF处理	未刺激对照	未报告	未报告	可作相对约束；抗总ELK1	local	未报告	未报告	未报告	作者ImageJ背景校正后报告均值	EGR1 -603..-315 bp

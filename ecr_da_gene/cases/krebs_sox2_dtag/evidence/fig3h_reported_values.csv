@@ -1,0 +1,2 @@
+study,figure,cre,gene,perturbed_tf,replicate_scope,source_commit,source_location,source_comment,first_percent_as_written,second_percent_as_written,absolute_gap_percentage_points,first_bp_as_written,second_bp_as_written,condition_order,starting_sox2_occupancy
+E-MTAB-15014,3h,GenomicTile_45319426,,SOX2,pooled,ae80dad27cba8bec44fcca1ef083f13d7dcd9ef6,scripts/figure3.r:218,56%-33% | 307bp-296bp,56,33,23,307,296,unverified,

@@ -1,0 +1,31 @@
+{
+  "target": "E3",
+  "formula_version": "product_v1",
+  "tick_seconds": 60,
+  "allowed_tables": [
+    "fig3h_accessibility"
+  ],
+  "conditions": [
+    "untreated",
+    "dtag_2h"
+  ],
+  "parameters": {
+    "untreated": {
+      "D": {
+        "kind": "unknown"
+      },
+      "R": {
+        "kind": "unknown"
+      }
+    },
+    "dtag_2h": {
+      "D": {
+        "kind": "unknown"
+      },
+      "R": {
+        "kind": "unknown"
+      }
+    }
+  },
+  "task_id": "prepare_krebs_fig3h"
+}

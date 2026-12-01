@@ -1,4 +1,0 @@
-quantity	value	unit	error	error_type	locator	method	processing	context_id	use
-burst_onset_peak_initiation_rate_author_estimate	1.0	RNA/s	0.1	SEM	Fig 4D; Results	transcription-site tracking; calibrated PP7 signal	author-reported estimate	P24_GAL10_TS_tracking	published reference
-burst_onset_peak_initiation_rate_author_estimate	1.1	RNA/s	0.1	unreported here	Fig S5B; Results	DNA-label tracking; calibrated PP7 signal	author-reported estimate	P24_GAL10_DNA_tracking	published method comparison
-burst_onset_peak_initiation_rate_figure_estimate	1.0	RNA/s		not extracted	Fig 4D green curve peak	visual check against axis	approximate figure reading; same evidence as main text	P24_GAL10_TS_tracking	figure-text consistency check

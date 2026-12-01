@@ -1,0 +1,38 @@
+{
+  "versions": {
+    "E1": "06440fefc48377a3de8f1a0b4d6df4bf0046b0fccf9baba66c2535777389d064",
+    "E3": "9ccb67ec73c7f2bf6871c86d296837b75e799ad7eedd5cfc6f0ce4a71e704331"
+  },
+  "inputs": {
+    "background": "synthetic system 1",
+    "objects": {
+      "gene": "Gene1",
+      "cre": "CRE1"
+    },
+    "condition": "exposed",
+    "tick_seconds": 60,
+    "duration_ticks": {
+      "E1": 10,
+      "E3": 10
+    },
+    "state_scale": {
+      "quantity": "accessible_fraction",
+      "unit_or_scale": "fraction",
+      "normalization": "all classifiable CRE1 copies"
+    },
+    "occupancy": 0.3,
+    "initial_state": 0.3,
+    "D": {
+      "kind": "reference",
+      "value": 1
+    },
+    "R": {
+      "kind": "reference",
+      "value": 1
+    }
+  },
+  "final_state": 0.6,
+  "window_mean_U": 2.0,
+  "window_mean_Y": 2.0,
+  "window_total": 20.0
+}

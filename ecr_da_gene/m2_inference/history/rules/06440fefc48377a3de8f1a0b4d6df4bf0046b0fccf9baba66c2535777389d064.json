@@ -1,0 +1,140 @@
+{
+  "task": {
+    "target": "E1",
+    "formula_version": "window_net_v1",
+    "tick_seconds": 60,
+    "allowed_tables": [
+      "smf_counts"
+    ],
+    "conditions": [
+      "exposed"
+    ],
+    "parameters": {
+      "exposed": {}
+    },
+    "relation": "E1_demo",
+    "replicate": "1",
+    "window_ticks": [
+      0,
+      10
+    ]
+  },
+  "relation": {
+    "objects": {
+      "gene": "Gene1",
+      "cre": "CRE1"
+    },
+    "background": "synthetic system 1",
+    "stage": "E1",
+    "inputs": {
+      "state": {
+        "quantity": "accessible_fraction",
+        "unit_or_scale": "fraction",
+        "normalization": "all classifiable CRE1 copies",
+        "route": "E1_state"
+      },
+      "occupancy": {
+        "quantity": "occupancy_fraction",
+        "unit_or_scale": "fraction",
+        "normalization": "all classifiable CRE1 copies",
+        "route": "E1_occupancy",
+        "objects": {
+          "tf": "TF1"
+        }
+      }
+    }
+  },
+  "formula": {
+    "stage": "E1",
+    "definition": "M(end) - M(start), indexed by occupancy at start"
+  },
+  "references": {},
+  "dataset_id": "minimal_01",
+  "source": "Hand-written synthetic fixtures; CRE1 assigned to Gene1 by fixture design.",
+  "evidence": [
+    {
+      "id": "minimal_01/smf_counts/2/2",
+      "source": {
+        "table": "smf_counts",
+        "file": "smf_counts.csv",
+        "line": 2
+      },
+      "time": {
+        "original": {
+          "point": 0.0
+        },
+        "unit": "min",
+        "ticks": {
+          "point": 0.0
+        }
+      },
+      "quantity": "accessible_fraction",
+      "value": 0.3,
+      "identity": {
+        "sample": "S0",
+        "condition": "exposed",
+        "replicate": "1"
+      }
+    },
+    {
+      "id": "minimal_01/smf_counts/2/1",
+      "source": {
+        "table": "smf_counts",
+        "file": "smf_counts.csv",
+        "line": 2
+      },
+      "time": {
+        "original": {
+          "point": 0.0
+        },
+        "unit": "min",
+        "ticks": {
+          "point": 0.0
+        }
+      },
+      "quantity": "occupancy_fraction",
+      "value": 0.3,
+      "identity": {
+        "sample": "S0",
+        "condition": "exposed",
+        "replicate": "1"
+      }
+    },
+    {
+      "id": "minimal_01/smf_counts/3/2",
+      "source": {
+        "table": "smf_counts",
+        "file": "smf_counts.csv",
+        "line": 3
+      },
+      "time": {
+        "original": {
+          "point": 10.0
+        },
+        "unit": "min",
+        "ticks": {
+          "point": 10.0
+        }
+      },
+      "quantity": "accessible_fraction",
+      "value": 0.6,
+      "identity": {
+        "sample": "S10",
+        "condition": "exposed",
+        "replicate": "1"
+      }
+    }
+  ],
+  "status": "estimated",
+  "result": {
+    "occupancy_at_start": 0.3,
+    "initial_state": 0.3,
+    "final_state": 0.6,
+    "window_net_change": 0.3,
+    "unit": "fraction",
+    "unseparated": [
+      "other inputs",
+      "state turnover"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "dataset_id": "holdout_06",
+  "source": "Independent synthetic fixture; resource-only perturbation",
+  "tables": [
+    {
+      "id": "heldout_rna",
+      "file": "rna.csv",
+      "method": "synthetic RNA pulse",
+      "objects": {
+        "gene": "Gene1",
+        "cre": "CRE1"
+      },
+      "background": "synthetic system 1",
+      "identity_columns": {
+        "sample": "sample",
+        "condition": "condition",
+        "replicate": "replicate"
+      },
+      "outputs": [
+        {
+          "quantity": "rna_produced",
+          "columns": {
+            "value": "produced"
+          },
+          "unit_or_scale": "new transcripts per gene copy",
+          "normalization": "per gene copy",
+          "destinations": [
+            "challenge"
+          ],
+          "time": {
+            "start": "start",
+            "end": "end"
+          },
+          "time_unit": "min"
+        }
+      ]
+    }
+  ]
+}

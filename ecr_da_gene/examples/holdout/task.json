@@ -1,0 +1,14 @@
+{
+  "target": "challenge",
+  "formula_version": "product_v1",
+  "tick_seconds": 60,
+  "allowed_tables": [
+    "heldout_rna"
+  ],
+  "conditions": [
+    "resource_0.8"
+  ],
+  "parameters": {
+    "resource_0.8": {}
+  }
+}

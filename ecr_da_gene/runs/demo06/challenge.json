@@ -1,0 +1,107 @@
+{
+  "versions": {
+    "E1": "06440fefc48377a3de8f1a0b4d6df4bf0046b0fccf9baba66c2535777389d064",
+    "E3": "9ccb67ec73c7f2bf6871c86d296837b75e799ad7eedd5cfc6f0ce4a71e704331"
+  },
+  "prediction": {
+    "versions": {
+      "E1": "06440fefc48377a3de8f1a0b4d6df4bf0046b0fccf9baba66c2535777389d064",
+      "E3": "9ccb67ec73c7f2bf6871c86d296837b75e799ad7eedd5cfc6f0ce4a71e704331"
+    },
+    "inputs": {
+      "background": "synthetic system 1",
+      "objects": {
+        "gene": "Gene1",
+        "cre": "CRE1"
+      },
+      "condition": "exposed",
+      "tick_seconds": 60,
+      "duration_ticks": {
+        "E1": 10,
+        "E3": 10
+      },
+      "state_scale": {
+        "quantity": "accessible_fraction",
+        "unit_or_scale": "fraction",
+        "normalization": "all classifiable CRE1 copies"
+      },
+      "occupancy": 0.3,
+      "initial_state": 0.3,
+      "D": {
+        "kind": "reference",
+        "value": 1
+      },
+      "R": {
+        "kind": "known",
+        "value": 0.8
+      }
+    },
+    "final_state": 0.6,
+    "window_mean_U": 2.0,
+    "window_mean_Y": 1.6,
+    "window_total": 16.0
+  },
+  "transfer": "resource_only",
+  "fitting_ids": [
+    "minimal_01/smf_counts/2/2",
+    "minimal_01/smf_counts/2/1",
+    "minimal_01/smf_counts/3/2",
+    "minimal_01/nascent_window/2/1",
+    "minimal_01/nascent_window/2/2"
+  ],
+  "heldout": {
+    "quantity": "rna_produced",
+    "columns": {
+      "value": "produced"
+    },
+    "unit_or_scale": "new transcripts per gene copy",
+    "normalization": "per gene copy",
+    "destinations": [
+      "challenge"
+    ],
+    "time": {
+      "original": {
+        "start": 10.0,
+        "end": 20.0
+      },
+      "unit": "min",
+      "ticks": {
+        "start": 10.0,
+        "end": 20.0
+      }
+    },
+    "time_unit": "min",
+    "raw_values": {
+      "value": 15.0
+    },
+    "value": 15.0,
+    "window_mean_per_tick": {
+      "value": 1.5,
+      "unit": "new transcripts per gene copy per tick"
+    },
+    "id": "holdout_06/heldout_rna/2/1",
+    "identity": {
+      "sample": "HOLD1",
+      "condition": "resource_0.8",
+      "replicate": "1"
+    },
+    "source": {
+      "table": "heldout_rna",
+      "file": "rna.csv",
+      "line": 2
+    },
+    "method": "synthetic RNA pulse",
+    "objects": {
+      "gene": "Gene1",
+      "cre": "CRE1"
+    },
+    "background": "synthetic system 1"
+  },
+  "data_source": "Independent synthetic fixture; resource-only perturbation",
+  "window_total_predicted": 16.0,
+  "window_total_observed": 15.0,
+  "signed_error": 1.0,
+  "absolute_error": 1.0,
+  "relative_error": 0.06666666666666667,
+  "unit": "new transcripts per gene copy"
+}

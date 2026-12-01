@@ -1,0 +1,45 @@
+{
+  "status": "combined_only",
+  "constraints": [
+    {
+      "product_of_powers": {
+        "U": "1"
+      },
+      "value": 10.000000000000002
+    },
+    {
+      "product_of_powers": {
+        "TF1": "1",
+        "TF2": "1"
+      },
+      "value": 1.0999999999999999
+    }
+  ],
+  "formula_version": "positive_product_v1",
+  "task": {
+    "unit": "new transcripts per copy per tick",
+    "source": "synthetic hand-calculation",
+    "shared_U": "same baseline in both conditions",
+    "factors": [
+      "TF1",
+      "TF2"
+    ],
+    "conditions": [
+      {
+        "condition": "control",
+        "Y": 10,
+        "R": 1,
+        "active": []
+      },
+      {
+        "condition": "both",
+        "Y": 11,
+        "R": 1,
+        "active": [
+          "TF1",
+          "TF2"
+        ]
+      }
+    ]
+  }
+}

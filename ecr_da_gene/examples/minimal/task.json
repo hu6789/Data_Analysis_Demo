@@ -1,0 +1,23 @@
+{
+  "target": "E3",
+  "formula_version": "product_v1",
+  "tick_seconds": 60,
+  "allowed_tables": [
+    "nascent_window"
+  ],
+  "conditions": [
+    "exposed"
+  ],
+  "parameters": {
+    "exposed": {
+      "D": {
+        "kind": "reference",
+        "value": 1
+      },
+      "R": {
+        "kind": "reference",
+        "value": 1
+      }
+    }
+  }
+}

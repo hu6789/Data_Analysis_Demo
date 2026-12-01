@@ -1,0 +1,121 @@
+{
+  "task": {
+    "target": "E3",
+    "formula_version": "window_product_v1",
+    "tick_seconds": 60,
+    "allowed_tables": [
+      "nascent_window"
+    ],
+    "conditions": [
+      "exposed"
+    ],
+    "parameters": {
+      "exposed": {
+        "D": {
+          "kind": "reference",
+          "value": 1
+        },
+        "R": {
+          "kind": "reference",
+          "value": 1
+        }
+      }
+    },
+    "relation": "E3_demo",
+    "replicate": "1",
+    "window_ticks": [
+      0,
+      10
+    ]
+  },
+  "relation": {
+    "objects": {
+      "gene": "Gene1",
+      "cre": "CRE1"
+    },
+    "background": "synthetic system 1",
+    "stage": "E3",
+    "inputs": {
+      "state": {
+        "quantity": "accessible_fraction",
+        "unit_or_scale": "fraction",
+        "normalization": "all classifiable CRE1 copies",
+        "route": "E3_state"
+      },
+      "rna": {
+        "quantity": "rna_produced",
+        "unit_or_scale": "new transcripts per gene copy",
+        "normalization": "per gene copy",
+        "route": "E3_output"
+      }
+    }
+  },
+  "formula": {
+    "stage": "E3",
+    "definition": "Window mean U = window total / duration in ticks / R / D; D and R constant across window. Calibration indexed by initial M."
+  },
+  "references": {},
+  "dataset_id": "minimal_01",
+  "source": "Hand-written synthetic fixtures; CRE1 assigned to Gene1 by fixture design.",
+  "evidence": [
+    {
+      "id": "minimal_01/nascent_window/2/1",
+      "source": {
+        "table": "nascent_window",
+        "file": "nascent_window.csv",
+        "line": 2
+      },
+      "time": {
+        "original": {
+          "point": 0.0
+        },
+        "unit": "min",
+        "ticks": {
+          "point": 0.0
+        }
+      },
+      "quantity": "accessible_fraction",
+      "value": 0.6,
+      "identity": {
+        "sample": "R1",
+        "condition": "exposed",
+        "replicate": "1"
+      }
+    },
+    {
+      "id": "minimal_01/nascent_window/2/2",
+      "source": {
+        "table": "nascent_window",
+        "file": "nascent_window.csv",
+        "line": 2
+      },
+      "time": {
+        "original": {
+          "start": 0.0,
+          "end": 10.0
+        },
+        "unit": "min",
+        "ticks": {
+          "start": 0.0,
+          "end": 10.0
+        }
+      },
+      "quantity": "rna_produced",
+      "value": 20.0,
+      "identity": {
+        "sample": "R1",
+        "condition": "exposed",
+        "replicate": "1"
+      }
+    }
+  ],
+  "status": "estimated",
+  "result": {
+    "state_at_start": 0.6,
+    "window_total": 20.0,
+    "window_mean_Y": 2.0,
+    "window_mean_U": 2.0,
+    "unit": "new transcripts per gene copy per tick",
+    "reconstructed_window_total": 20.0
+  }
+}

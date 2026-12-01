@@ -1,0 +1,20 @@
+{
+  "target": "E1",
+  "formula_version": "window_net_v1",
+  "tick_seconds": 60,
+  "allowed_tables": [
+    "smf_counts"
+  ],
+  "conditions": [
+    "exposed"
+  ],
+  "parameters": {
+    "exposed": {}
+  },
+  "relation": "E1_demo",
+  "replicate": "1",
+  "window_ticks": [
+    0,
+    10
+  ]
+}

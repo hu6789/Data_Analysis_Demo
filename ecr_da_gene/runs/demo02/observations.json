@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "dataset_id": "minimal_01",
+  "source": "Hand-written synthetic fixtures; CRE1 assigned to Gene1 by fixture design.",
+  "tick_seconds": 60.0,
+  "observations": [
+    {
+      "quantity": "occupancy_fraction",
+      "columns": {
+        "numerator": "occupied",
+        "denominator": "classifiable"
+      },
+      "unit_or_scale": "fraction",
+      "normalization": "all classifiable CRE1 copies",
+      "destinations": [
+        "E1_occupancy"
+      ],
+      "time": {
+        "original": {
+          "point": 0.0
+        },
+        "unit": "min",
+        "ticks": {
+          "point": 0.0
+        }
+      },
+      "time_unit": "min",
+      "denominator_definition": "all classifiable CRE1 copies",
+      "raw_values": {
+        "numerator": 30.0,
+        "denominator": 100.0
+      },
+      "value": 0.3,
+      "id": "minimal_01/smf_counts/2/1",
+      "identity": {
+        "sample": "S0",
+        "condition": "exposed",
+        "replicate": "1"
+      },
+      "source": {
+        "table": "smf_counts",
+        "file": "smf_counts.csv",
+        "line": 2
+      },
+      "method": "synthetic SMF",
+      "objects": {
+        "gene": "Gene1",
+        "cre": "CRE1",
+        "tf": "TF1"
+      },
+      "background": "synthetic system 1"
+    },
+    {
+      "quantity": "accessible_fraction",
+      "columns": {
+        "numerator": "open",
+        "denominator": "classifiable"
+      },
+      "unit_or_scale": "fraction",
+      "normalization": "all classifiable CRE1 copies",
+      "destinations": [
+        "E1_state",
+        "E3_state",
+        "M3_initial_state"
+      ],
+      "time": {
+        "original": {
+          "point": 0.0
+        },
+        "unit": "min",
+        "ticks": {
+          "point": 0.0
+        }
+      },
+      "time_unit": "min",
+      "denominator_definition": "all classifiable CRE1 copies",
+      "raw_values": {
+        "numerator": 30.0,
+        "denominator": 100.0
+      },
+      "value": 0.3,
+      "id": "minimal_01/smf_counts/2/2",
+      "identity": {
+        "sample": "S0",
+        "condition": "exposed",
+        "replicate": "1"
+      },
+      "source": {
+        "table": "smf_counts",
+        "file": "smf_counts.csv",
+        "line": 2
+      },
+      "method": "synthetic SMF",
+      "objects": {
+        "gene": "Gene1",
+        "cre": "CRE1",
+        "tf": "TF1"
+      },
+      "background": "synthetic system 1"
+    },
+    {
+      "quantity": "occupancy_fraction",
+      "columns": {
+        "numerator": "occupied",
+        "denominator": "classifiable"
+      },
+      "unit_or_scale": "fraction",
+      "normalization": "all classifiable CRE1 copies",
+      "destinations": [
+        "E1_occupancy"
+      ],
+      "time": {
+        "original": {
+          "point": 10.0
+        },
+        "unit": "min",
+        "ticks": {
+          "point": 10.0
+        }
+      },
+      "time_unit": "min",
+      "denominator_definition": "all classifiable CRE1 copies",
+      "raw_values": {
+        "numerator": 30.0,
+        "denominator": 100.0
+      },
+      "value": 0.3,
+      "id": "minimal_01/smf_counts/3/1",
+      "identity": {
+        "sample": "S10",
+        "condition": "exposed",
+        "replicate": "1"
+      },
+      "source": {
+        "table": "smf_counts",
+        "file": "smf_counts.csv",
+        "line": 3
+      },
+      "method": "synthetic SMF",
+      "objects": {
+        "gene": "Gene1",
+        "cre": "CRE1",
+        "tf": "TF1"
+      },
+      "background": "synthetic system 1"
+    },
+    {
+      "quantity": "accessible_fraction",
+      "columns": {
+        "numerator": "open",
+        "denominator": "classifiable"
+      },
+      "unit_or_scale": "fraction",
+      "normalization": "all classifiable CRE1 copies",
+      "destinations": [
+        "E1_state",
+        "E3_state",
+        "M3_initial_state"
+      ],
+      "time": {
+        "original": {
+          "point": 10.0
+        },
+        "unit": "min",
+        "ticks": {
+          "point": 10.0
+        }
+      },
+      "time_unit": "min",
+      "denominator_definition": "all classifiable CRE1 copies",
+      "raw_values": {
+        "numerator": 60.0,
+        "denominator": 100.0
+      },
+      "value": 0.6,
+      "id": "minimal_01/smf_counts/3/2",
+      "identity": {
+        "sample": "S10",
+        "condition": "exposed",
+        "replicate": "1"
+      },
+      "source": {
+        "table": "smf_counts",
+        "file": "smf_counts.csv",
+        "line": 3
+      },
+      "method": "synthetic SMF",
+      "objects": {
+        "gene": "Gene1",
+        "cre": "CRE1",
+        "tf": "TF1"
+      },
+      "background": "synthetic system 1"
+    },
+    {
+      "quantity": "mark_signal",
+      "columns": {
+        "value": "h3k27ac"
+      },
+      "unit_or_scale": "relative enrichment",
+      "normalization": "reference sample mean = 1",
+      "destinations": [
+        "E1_state",
+        "E3_state",
+        "M3_initial_state"
+      ],
+      "time": {
+        "original": {
+          "point": 10.0
+        },
+        "unit": "min",
+        "ticks": {
+          "point": 10.0
+        }
+      },
+      "time_unit": "min",
+      "raw_values": {
+        "value": 1.4
+      },
+      "value": 1.4,
+      "id": "minimal_01/mark_signal/2/1",
+      "identity": {
+        "sample": "H1",
+        "condition": "exposed",
+        "replicate": "1"
+      },
+      "source": {
+        "table": "mark_signal",
+        "file": "mark_signal.csv",
+        "line": 2
+      },
+      "method": "synthetic histone ChIP",
+      "objects": {
+        "gene": "Gene1",
+        "cre": "CRE1",
+        "mark": "H3K27ac"
+      },
+      "background": "synthetic system 1"
+    },
+    {
+      "quantity": "accessible_fraction",
+      "columns": {
+        "value": "open_fraction"
+      },
+      "unit_or_scale": "fraction",
+      "normalization": "all classifiable CRE1 copies",
+      "destinations": [
+        "E1_state",
+        "E3_state",
+        "M3_initial_state"
+      ],
+      "time": {
+        "original": {
+          "point": 0.0
+        },
+        "unit": "min",
+        "ticks": {
+          "point": 0.0
+        }
+      },
+      "time_unit": "min",
+      "raw_values": {
+        "value": 0.6
+      },
+      "value": 0.6,
+      "denominator_count": null,
+      "denominator_definition": "all classifiable CRE1 copies",
+      "id": "minimal_01/nascent_window/2/1",
+      "identity": {
+        "sample": "R1",
+        "condition": "exposed",
+        "replicate": "1"
+      },
+      "source": {
+        "table": "nascent_window",
+        "file": "nascent_window.csv",
+        "line": 2
+      },
+      "method": "paired opening and synthetic RNA pulse",
+      "objects": {
+        "gene": "Gene1",
+        "cre": "CRE1"
+      },
+      "background": "synthetic system 1"
+    },
+    {
+      "quantity": "rna_produced",
+      "columns": {
+        "value": "produced"
+      },
+      "unit_or_scale": "new transcripts per gene copy",
+      "normalization": "per gene copy",
+      "destinations": [
+        "E3_output",
+        "challenge"
+      ],
+      "time": {
+        "original": {
+          "start": 0.0,
+          "end": 10.0
+        },
+        "unit": "min",
+        "ticks": {
+          "start": 0.0,
+          "end": 10.0
+        }
+      },
+      "time_unit": "min",
+      "raw_values": {
+        "value": 20.0
+      },
+      "value": 20.0,
+      "window_mean_per_tick": {
+        "value": 2.0,
+        "unit": "new transcripts per gene copy per tick"
+      },
+      "id": "minimal_01/nascent_window/2/2",
+      "identity": {
+        "sample": "R1",
+        "condition": "exposed",
+        "replicate": "1"
+      },
+      "source": {
+        "table": "nascent_window",
+        "file": "nascent_window.csv",
+        "line": 2
+      },
+      "method": "paired opening and synthetic RNA pulse",
+      "objects": {
+        "gene": "Gene1",
+        "cre": "CRE1"
+      },
+      "background": "synthetic system 1"
+    }
+  ]
+}

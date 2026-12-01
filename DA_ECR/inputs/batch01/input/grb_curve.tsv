@@ -1,5 +1,0 @@
-source_id	panel	object_id	quantity	value	unit	time	time_unit	time_kind	zero	cell	sample_id	n	error_type	method	denominator	scope	use
-B06; primary K99	Fig 2A, p143	EGFR_associated_GRB2	complex_concentration_graph_estimate	16.0	nM	13.4	s	刺激后时点；图读近似	加入 EGF	大鼠原代肝细胞	未报告	未核实	图有误差棒，类型未核实	图像数字化，实验误差棒中点；原图分辨率限制，时间及浓度均为估读	图示浓度	cross_layer	可作跨层核对；Fig 2A图注为受体结合Grb2，正文称direct；优先核清原IP选择性再选择全受体结合池或直接池。
-B06; primary K99	Fig 2A, p143	EGFR_associated_GRB2	complex_concentration_graph_estimate	11.5	nM	27.1	s	刺激后时点；图读近似	加入 EGF	大鼠原代肝细胞	未报告	未核实	图有误差棒，类型未核实	图像数字化，实验误差棒中点；原图分辨率限制，时间及浓度均为估读	图示浓度	cross_layer	可作跨层核对；Fig 2A图注为受体结合Grb2，正文称direct；优先核清原IP选择性再选择全受体结合池或直接池。
-B06; primary K99	Fig 2A, p143	EGFR_associated_GRB2	complex_concentration_graph_estimate	6.6	nM	41.6	s	刺激后时点；图读近似	加入 EGF	大鼠原代肝细胞	未报告	未核实	图有误差棒，类型未核实	图像数字化，实验误差棒中点；原图分辨率限制，时间及浓度均为估读	图示浓度	cross_layer	可作跨层核对；Fig 2A图注为受体结合Grb2，正文称direct；优先核清原IP选择性再选择全受体结合池或直接池。
-B06; primary K99	Fig 2A, p143	EGFR_associated_GRB2	complex_concentration_graph_estimate	5.7	nM	56.3	s	刺激后时点；图读近似	加入 EGF	大鼠原代肝细胞	未报告	未核实	图有误差棒，类型未核实	图像数字化，实验误差棒中点；原图分辨率限制，时间及浓度均为估读	图示浓度	cross_layer	可作跨层核对；Fig 2A图注为受体结合Grb2，正文称direct；优先核清原IP选择性再选择全受体结合池或直接池。

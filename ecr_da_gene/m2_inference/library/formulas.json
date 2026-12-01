@@ -1,0 +1,10 @@
+{
+  "window_net_v1": {
+    "stage": "E1",
+    "definition": "M(end) - M(start), indexed by occupancy at start"
+  },
+  "window_product_v1": {
+    "stage": "E3",
+    "definition": "Window mean U = window total / duration in ticks / R / D; D and R constant across window. Calibration indexed by initial M."
+  }
+}

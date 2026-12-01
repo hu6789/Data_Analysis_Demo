@@ -1,0 +1,38 @@
+{
+  "dataset_id": "krebs_sox2_dtag_fig3h",
+  "source": "Baderna et al. 2026, Fig. 3h; E-MTAB-15014",
+  "tables": [
+    {
+      "id": "fig3h_accessibility",
+      "file": "fig3h_accessibility.csv",
+      "method": "bait-capture SMF; Fig. 3h pooled reported percentage",
+      "objects": {
+        "cre": "GenomicTile_45319426",
+        "tf": "SOX2"
+      },
+      "background": "mouse ESC SOX2 dTAG; time relative to collection in each arm",
+      "identity_columns": {
+        "sample": "sample",
+        "condition": "condition",
+        "replicate": "replicate"
+      },
+      "outputs": [
+        {
+          "quantity": "accessible_fraction",
+          "columns": {
+            "value": "accessible_fraction"
+          },
+          "unit_or_scale": "fraction",
+          "normalization": "Fig. 3h accessible percentage within each pooled group / 100",
+          "destinations": [
+            "E1_state"
+          ],
+          "time": {
+            "point": "minute"
+          },
+          "time_unit": "min"
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,0 @@
-source_id	title	doi	url	verified
-K99	Kholodenko et al. Quantification of short term signaling by the epidermal growth factor receptor (10514507)	10.1074/jbc.274.42.30169	https://models.cellml.org/workspace/394/@@rawfile/6029198d56f34b30841b0e339f1d17d148359f30/kholodenko_demin_moehren_hoek_1999.cellml	CellML 原件随包；解析参数、方程和初值。原文动力学证据通过 B06 重绘核读；作者逐参数原始来源尚未确认。相关 SBML 编号 BIOMD0000000048。
-B06	Blinov et al. A network model of early events in epidermal growth factor receptor signaling	10.1016/j.biosystems.2005.06.014	https://health.uconn.edu/blinov-lab/wp-content/uploads/sites/183/2017/11/Blinov_BioSystems_2006.pdf	PDF p.143 Fig 2A；重绘 K99 实验误差棒，同一批证据。
-L11	Liu et al. p300-dependent ATF5 acetylation (21791614)	10.1128/MCB.05887-11	https://pmc.ncbi.nlm.nih.gov/articles/PMC3165717/	正文、方法与图注；本批取得正文数值界限、相对方向；未取得逐重复数据和独立补表。
-C96	Chook et al. Grb2–mSos1 (8940013)	10.1074/jbc.271.48.30472	https://pubmed.ncbi.nlm.nih.gov/8940013/	摘要核到纯化蛋白平衡常数；不得用其替代 v10 细胞模型参数。
-G11	Gregg & Fraizer. Transcriptional regulation of EGR1 (22593802)	10.1177/1947601911431885	https://pmc.ncbi.nlm.nih.gov/articles/PMC3352154/	正文 Fig 3B 条带定量；3C 是另一标尺。
-BF00	Brightman & Fell. Differential feedback regulation (11024454)	10.1016/S0014-5793(00)02037-8	https://models.physiomeproject.org/exposure/55e182564e746cc9bac6b03ad7778d4d	PC12 候选；模型页说明浓度无量纲，百分比活化输出未加入此版；未组装或提取参数。

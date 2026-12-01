@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "dataset_id": "krebs_sox2_dtag_fig3h",
+  "source": "Baderna et al. 2026, Fig. 3h; E-MTAB-15014",
+  "tick_seconds": 60.0,
+  "observations": [
+    {
+      "quantity": "accessible_fraction",
+      "columns": {
+        "value": "accessible_fraction"
+      },
+      "unit_or_scale": "fraction",
+      "normalization": "Fig. 3h accessible percentage within each pooled group / 100",
+      "destinations": [
+        "E1_state"
+      ],
+      "time": {
+        "original": {
+          "point": 0.0
+        },
+        "unit": "min",
+        "ticks": {
+          "point": 0.0
+        }
+      },
+      "time_unit": "min",
+      "raw_values": {
+        "value": 0.56
+      },
+      "value": 0.56,
+      "denominator_count": null,
+      "denominator_definition": "Fig. 3h accessible percentage within each pooled group / 100",
+      "id": "krebs_sox2_dtag_fig3h/fig3h_accessibility/2/1",
+      "identity": {
+        "sample": "fig3h_untreated_pooled",
+        "condition": "untreated",
+        "replicate": "pooled"
+      },
+      "source": {
+        "table": "fig3h_accessibility",
+        "file": "fig3h_accessibility.csv",
+        "line": 2
+      },
+      "method": "bait-capture SMF; Fig. 3h pooled reported percentage",
+      "objects": {
+        "cre": "GenomicTile_45319426",
+        "tf": "SOX2"
+      },
+      "background": "mouse ESC SOX2 dTAG; time relative to collection in each arm"
+    },
+    {
+      "quantity": "accessible_fraction",
+      "columns": {
+        "value": "accessible_fraction"
+      },
+      "unit_or_scale": "fraction",
+      "normalization": "Fig. 3h accessible percentage within each pooled group / 100",
+      "destinations": [
+        "E1_state"
+      ],
+      "time": {
+        "original": {
+          "point": 0.0
+        },
+        "unit": "min",
+        "ticks": {
+          "point": 0.0
+        }
+      },
+      "time_unit": "min",
+      "raw_values": {
+        "value": 0.33
+      },
+      "value": 0.33,
+      "denominator_count": null,
+      "denominator_definition": "Fig. 3h accessible percentage within each pooled group / 100",
+      "id": "krebs_sox2_dtag_fig3h/fig3h_accessibility/3/1",
+      "identity": {
+        "sample": "fig3h_dtag_2h_pooled",
+        "condition": "dtag_2h",
+        "replicate": "pooled"
+      },
+      "source": {
+        "table": "fig3h_accessibility",
+        "file": "fig3h_accessibility.csv",
+        "line": 3
+      },
+      "method": "bait-capture SMF; Fig. 3h pooled reported percentage",
+      "objects": {
+        "cre": "GenomicTile_45319426",
+        "tf": "SOX2"
+      },
+      "background": "mouse ESC SOX2 dTAG; time relative to collection in each arm"
+    }
+  ]
+}

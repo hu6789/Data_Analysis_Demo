@@ -1,0 +1,3 @@
+sample,condition,replicate,minute,classifiable,open,occupied
+S0,exposed,1,0,100,30,30
+S10,exposed,1,10,100,60,30
