@@ -1,0 +1,31 @@
+{
+  "source_doi": "10.1038/ng.2905",
+  "source_table": "Table 1",
+  "source_csv": "cases/hammar_laci_e6/evidence/hammar_table1.csv",
+  "assumption": "stationary alternating bound and unbound intervals",
+  "q_denominator": "mean bound time + mean unbound time, both in seconds",
+  "D_observation": "inverse enzymatic reporter repression ratio",
+  "rule": "D(q) = 1 + s*q, with D(0) fixed at 1",
+  "old_slope": -0.958,
+  "slope_calibrated_on_O1_only": -0.9874528301886792,
+  "results": [
+    {
+      "operator": "lacO1",
+      "q_from_kinetics": 0.9114359415305245,
+      "D_reporter_proxy": 0.1,
+      "D_old_rule": 0.12684436801375754,
+      "D_O1_rule": 0.09999999999999998,
+      "O1_rule_role": "calibration",
+      "O1_rule_prediction_minus_observed": -2.7755575615628914e-17
+    },
+    {
+      "operator": "lacO_sym",
+      "q_from_kinetics": 0.9528688524590163,
+      "D_reporter_proxy": 0.03367003367003367,
+      "D_old_rule": 0.0871516393442624,
+      "D_O1_rule": 0.059086954840705364,
+      "O1_rule_role": "cross_operator_check",
+      "O1_rule_prediction_minus_observed": 0.025416921170671694
+    }
+  ]
+}

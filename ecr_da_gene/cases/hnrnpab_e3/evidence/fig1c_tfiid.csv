@@ -1,0 +1,4 @@
+gene,mark,npe_bp,relative_activity,reference,background,source,value_kind
+HNRNPAB,H3K4me3,20,0.48,matched naked DNA,TFIID-dependent in vitro,PMC11298586 Fig. 1C,approximate figure readout
+HNRNPAB,H3K4me3,35,0.62,matched naked DNA,TFIID-dependent in vitro,PMC11298586 Fig. 1C,approximate figure readout
+HNRNPAB,H3K4me3,51,0.82,matched naked DNA,TFIID-dependent in vitro,PMC11298586 Fig. 1C,approximate figure readout

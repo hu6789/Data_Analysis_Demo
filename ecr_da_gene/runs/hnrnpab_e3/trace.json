@@ -1,0 +1,106 @@
+{
+  "task": {
+    "formula_version": "promoter_e3_table_v1",
+    "table": {
+      "file": "cases/hnrnpab_e3/evidence/fig1c_tfiid.csv",
+      "columns": {
+        "gene": "gene",
+        "mark": "mark",
+        "background": "background",
+        "source": "source",
+        "npe_bp": "npe_bp",
+        "relative_G4": "relative_activity",
+        "baseline": "reference",
+        "approximate": "value_kind"
+      }
+    },
+    "steps": [
+      {
+        "gene": "HNRNPAB",
+        "mark": "H3K4me3",
+        "background": "TFIID-dependent in vitro",
+        "npe_bp": 20
+      },
+      {
+        "gene": "HNRNPAB",
+        "mark": "H3K4me3",
+        "background": "TFIID-dependent in vitro",
+        "npe_bp": 35
+      },
+      {
+        "gene": "HNRNPAB",
+        "mark": "H3K4me3",
+        "background": "TFIID-dependent in vitro",
+        "npe_bp": 51
+      },
+      {
+        "gene": "HNRNPAB",
+        "mark": "H3K4me3",
+        "background": "TFIID-dependent in vitro",
+        "npe_bp": 36
+      }
+    ]
+  },
+  "trace": [
+    {
+      "tick": 0,
+      "inputs": {
+        "gene": "HNRNPAB",
+        "mark": "H3K4me3",
+        "background": "TFIID-dependent in vitro",
+        "npe_bp": 20
+      },
+      "table": "cases/hnrnpab_e3/evidence/fig1c_tfiid.csv",
+      "relative_G4": 0.48,
+      "baseline": "matched naked DNA",
+      "source": "PMC11298586 Fig. 1C",
+      "approximate": true,
+      "value_kind": "approximate figure readout",
+      "line": 2
+    },
+    {
+      "tick": 1,
+      "inputs": {
+        "gene": "HNRNPAB",
+        "mark": "H3K4me3",
+        "background": "TFIID-dependent in vitro",
+        "npe_bp": 35
+      },
+      "table": "cases/hnrnpab_e3/evidence/fig1c_tfiid.csv",
+      "relative_G4": 0.62,
+      "baseline": "matched naked DNA",
+      "source": "PMC11298586 Fig. 1C",
+      "approximate": true,
+      "value_kind": "approximate figure readout",
+      "line": 3
+    },
+    {
+      "tick": 2,
+      "inputs": {
+        "gene": "HNRNPAB",
+        "mark": "H3K4me3",
+        "background": "TFIID-dependent in vitro",
+        "npe_bp": 51
+      },
+      "table": "cases/hnrnpab_e3/evidence/fig1c_tfiid.csv",
+      "relative_G4": 0.82,
+      "baseline": "matched naked DNA",
+      "source": "PMC11298586 Fig. 1C",
+      "approximate": true,
+      "value_kind": "approximate figure readout",
+      "line": 4
+    },
+    {
+      "tick": 3,
+      "inputs": {
+        "gene": "HNRNPAB",
+        "mark": "H3K4me3",
+        "background": "TFIID-dependent in vitro",
+        "npe_bp": 36
+      },
+      "table": "cases/hnrnpab_e3/evidence/fig1c_tfiid.csv",
+      "relative_G4": null,
+      "reason": "uncalibrated_configuration"
+    }
+  ]
+}

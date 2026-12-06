@@ -1,0 +1,36 @@
+{
+  "history": {
+    "stage": "E6",
+    "tf": "LacI",
+    "cre": "O1",
+    "promoter": "PlacUV5",
+    "background": "E. coli in vitro, single-round transcription",
+    "source": "Sanchez et al. 2011, PMC3209775, Fig. 3B/C and Results",
+    "readout": "single-round run-off RNA relative to no-LacI control",
+    "reported_decrease_percent": 95.8,
+    "reported_uncertainty_percentage_points": 0.3,
+    "q_measured": null,
+    "q_assumed_for_calibration": 1.0,
+    "assumption_basis": "authors describe LacI concentration as saturating",
+    "D_observed": 0.042,
+    "formula": "D = 1 + s*q",
+    "s_conditional": -0.958
+  },
+  "factor_checks": [
+    {
+      "q_input": 0.0,
+      "role": "reference",
+      "D": 1.0
+    },
+    {
+      "q_input": 0.5,
+      "role": "model_prediction",
+      "D": 0.521
+    },
+    {
+      "q_input": 1.0,
+      "role": "calibration_endpoint",
+      "D": 0.042
+    }
+  ]
+}

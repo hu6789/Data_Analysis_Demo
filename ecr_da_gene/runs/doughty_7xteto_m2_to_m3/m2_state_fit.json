@@ -1,0 +1,11 @@
+{
+  "fit_replicate": 1,
+  "evaluation_replicate": 2,
+  "state": "fraction_promoters_active",
+  "drive": "avg_tf_bound",
+  "drive_rule": "left endpoint held constant",
+  "objective": "unweighted SSE at six post-initial sample times",
+  "k_on_per_TF_per_hour": 0.01288249551693135,
+  "k_off_per_hour": 0.0794328234724282,
+  "training_sse": 0.0017600591307316026
+}

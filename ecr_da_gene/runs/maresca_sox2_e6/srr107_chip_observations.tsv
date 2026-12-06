@@ -1,0 +1,5 @@
+tf	time	antibody	gsm	peak	chrom	start_mm10	end_mm10	covered_bp	region_bp	mean0	url
+SOX2	NT	anti-HA	GSM7473547	timeseriespeak_106847	chr3	34757671	34758307	636	636	72.9495873691151	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7473nnn/GSM7473547/suppl/GSM7473547_Timeseries_ChIPseq_SOX2-FKBP_NT_anti-HA.bw
+SOX2	2H	anti-HA	GSM7473548	timeseriespeak_106847	chr3	34757671	34758307	636	636	38.515714233026564	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7473nnn/GSM7473548/suppl/GSM7473548_Timeseries_ChIPseq_SOX2-FKBP_2H_anti-HA.bw
+OCT4	NT	anti-OCT4	GSM7473550	timeseriespeak_106847	chr3	34757671	34758307	636	636	73.74614651398089	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7473nnn/GSM7473550/suppl/GSM7473550_Timeseries_ChIPseq_SOX2-FKBP_NT_anti-OCT4.bw
+OCT4	2H	anti-OCT4	GSM7473551	timeseriespeak_106847	chr3	34757671	34758307	636	636	46.56692793684186	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7473nnn/GSM7473551/suppl/GSM7473551_Timeseries_ChIPseq_SOX2-FKBP_2H_anti-OCT4.bw

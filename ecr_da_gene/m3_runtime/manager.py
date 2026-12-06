@@ -20,6 +20,12 @@ def reverse(y, d, r):
 
 
 def simulate(task, bundle=None):
+    if task["formula_version"] == "promoter_e3_table_v1":
+        from .stages.promoter import lookup
+        return lookup(task)
+    if task["formula_version"] == "teto7_v1":
+        from .teto import simulate_teto
+        return simulate_teto(task)
     require(task["formula_version"] == VERSION, "unsupported runtime formula version")
     require(number(task["tick_seconds"]) > 0, "invalid tick duration")
     require(task["state_context"]["quantity"] == "accessible_fraction" and

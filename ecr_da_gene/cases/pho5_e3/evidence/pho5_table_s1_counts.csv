@@ -1,0 +1,7 @@
+strain,pho5_state,genotype,tata_box,rings_analyzed,config_0_count,config_1_count,config_2_count,config_3_count,config_4_count,config_5_count,config_6_count,config_7_count
+yM63.19,repressed,"pho4∆, pho80∆",mutant,210,141,10,29,15,6,1,7,1
+yM89.1,partially activated,"pho4[85-99], pho80∆",mutant,203,61,8,57,16,28,2,19,12
+yM19.2,activated,"PHO4, pho80∆",mutant,213,14,8,39,11,38,16,37,50
+yM2.1,repressed,"PHO4, PHO80",wild-type,210,125,25,28,9,7,2,9,5
+yM8.14,activated,"PHO4, pho80∆",wild-type,203,15,4,36,13,43,5,37,50
+yM156.1,repressed,"PHO4, PHO80, pho2∆",wild-type,209,109,20,41,12,13,5,7,2

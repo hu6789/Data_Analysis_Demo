@@ -1,0 +1,13 @@
+hour	assay	rep	file	region	start	end	covered_bp	mean0	url
+9	OCT4	series	GSE174774_Oct4_9h.bw	OCT4_peak_10469	34757702	34758399	697	11.65757881449148	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE174nnn/GSE174774/suppl/GSE174774_Oct4_9h.bw
+9	SOX2	series	GSE174774_Sox2_9h.bw	OCT4_peak_10469	34757702	34758399	697	9.414196003458251	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE174nnn/GSE174774/suppl/GSE174774_Sox2_9h.bw
+9	ATAC	1	GSM5327544_ATAC-seq_9h_rep1.bw	ATAC_peak_29030	34757810	34758151	341	32.7727093067337	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5327nnn/GSM5327544/suppl/GSM5327544_ATAC-seq_9h_rep1.bw
+9	ATAC	2	GSM5327545_ATAC-seq_9h_rep2.bw	ATAC_peak_29030	34757810	34758151	341	35.492339852967916	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5327nnn/GSM5327545/suppl/GSM5327545_ATAC-seq_9h_rep2.bw
+12	OCT4	series	GSE174774_Oct4_12h.bw	OCT4_peak_10469	34757702	34758399	697	5.986434959783787	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE174nnn/GSE174774/suppl/GSE174774_Oct4_12h.bw
+12	SOX2	series	GSE174774_Sox2_12h.bw	OCT4_peak_10469	34757702	34758399	697	12.316230001545362	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE174nnn/GSE174774/suppl/GSE174774_Sox2_12h.bw
+12	ATAC	1	GSM5327546_ATAC-seq_12h_rep1.bw	ATAC_peak_29030	34757810	34758151	341	28.631202004172586	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5327nnn/GSM5327546/suppl/GSM5327546_ATAC-seq_12h_rep1.bw
+12	ATAC	2	GSM5327547_ATAC-seq_12h_rep2.bw	ATAC_peak_29030	34757810	34758151	341	28.740982475168895	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5327nnn/GSM5327547/suppl/GSM5327547_ATAC-seq_12h_rep2.bw
+15	OCT4	series	GSE174774_Oct4_15h.bw	OCT4_peak_10469	34757702	34758399	697	3.9031961114711025	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE174nnn/GSE174774/suppl/GSE174774_Oct4_15h.bw
+15	SOX2	series	GSE174774_Sox2_15h.bw	OCT4_peak_10469	34757702	34758399	697	7.004142288498078	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE174nnn/GSE174774/suppl/GSE174774_Sox2_15h.bw
+15	ATAC	1	GSM5327548_ATAC-seq_15h_rep1.bw	ATAC_peak_29030	34757810	34758151	341	27.699361415203015	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5327nnn/GSM5327548/suppl/GSM5327548_ATAC-seq_15h_rep1.bw
+15	ATAC	2	GSM5327549_ATAC-seq_15h_rep2.bw	ATAC_peak_29030	34757810	34758151	341	31.11673201284101	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5327nnn/GSM5327549/suppl/GSM5327549_ATAC-seq_15h_rep2.bw

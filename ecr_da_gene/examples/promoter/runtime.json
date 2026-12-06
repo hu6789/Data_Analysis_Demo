@@ -1,0 +1,42 @@
+{
+  "formula_version": "promoter_e3_table_v1",
+  "table": {
+    "file": "cases/hnrnpab_e3/evidence/fig1c_tfiid.csv",
+    "columns": {
+      "gene": "gene",
+      "mark": "mark",
+      "background": "background",
+      "source": "source",
+      "npe_bp": "npe_bp",
+      "relative_G4": "relative_activity",
+      "baseline": "reference",
+      "approximate": "value_kind"
+    }
+  },
+  "steps": [
+    {
+      "gene": "HNRNPAB",
+      "mark": "H3K4me3",
+      "background": "TFIID-dependent in vitro",
+      "npe_bp": 20
+    },
+    {
+      "gene": "HNRNPAB",
+      "mark": "H3K4me3",
+      "background": "TFIID-dependent in vitro",
+      "npe_bp": 35
+    },
+    {
+      "gene": "HNRNPAB",
+      "mark": "H3K4me3",
+      "background": "TFIID-dependent in vitro",
+      "npe_bp": 51
+    },
+    {
+      "gene": "HNRNPAB",
+      "mark": "H3K4me3",
+      "background": "TFIID-dependent in vitro",
+      "npe_bp": 36
+    }
+  ]
+}

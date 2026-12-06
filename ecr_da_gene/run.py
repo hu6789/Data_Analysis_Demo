@@ -11,7 +11,7 @@ from m3_runtime.manager import simulate, invert
 def main():
     base = Path(__file__).resolve().parent / "examples/minimal"
     parser = argparse.ArgumentParser()
-    parser.add_argument("command", choices=["validate", "prepare", "simulate", "invert", "infer", "joint", "record", "replay", "challenge"])
+    parser.add_argument("command", choices=["validate", "prepare", "simulate", "invert", "infer", "joint", "record", "replay", "challenge", "replay-points", "predict-6h", "score-6h"])
     parser.add_argument("--dataset", type=Path, default=None)
     parser.add_argument("--task", type=Path, default=None)
     parser.add_argument("--output", type=Path)
@@ -21,11 +21,30 @@ def main():
     parser.add_argument("--reports", type=Path, nargs="+")
     parser.add_argument("--history", type=Path, default=base.parents[1] / "m2_inference/history/rules")
     parser.add_argument("--versions", type=Path)
+    parser.add_argument("--case-dir", type=Path, default=Path("runs/maresca_sox2_e6"))
     args = parser.parse_args()
     default_inputs = base.parent / "holdout" if args.command == "challenge" else base
     args.dataset = args.dataset or default_inputs / "dataset.json"
     args.task = args.task or default_inputs / "task.json"
     try:
+        if args.command in ("predict-6h", "score-6h"):
+            import json
+            from m3_runtime.holdout_points import predict, score
+            predicting = args.command == "predict-6h"
+            filename = "m3_prediction_6h.json" if predicting else "m3_score_6h.json"
+            if args.output:
+                parser.error("use --case-dir for the paired 6 h reports")
+            report = predict(args.case_dir) if predicting else score(args.case_dir)
+            save_bundle(report, args.case_dir / filename)
+            print(json.dumps(report, indent=2))
+            return
+        if args.command == "replay-points":
+            from m3_runtime.conditional_replay import replay_points
+            report = replay_points(args.case_dir, args.history)
+            save_bundle(report, args.output or args.case_dir / "conditional_replay.json")
+            for name, branch in report["branches"].items():
+                print(name, [round(p["replayed"], 6) for p in branch["trace"]])
+            return
         if args.command == "challenge":
             import json
             from m3_runtime.challenge import challenge
@@ -76,7 +95,9 @@ def main():
         if args.command in ("simulate", "invert"):
             inverse = args.command == "invert"
             config = read_json(args.runtime or base / ("inverse.json" if inverse else "runtime.json"))
-            if inverse:
+            if not inverse and config["formula_version"] in ("teto7_v1", "promoter_e3_table_v1"):
+                report = simulate(config)
+            elif inverse:
                 report = invert(config)
             else:
                 bundle = read_json(args.observations) if args.observations else prepare(args.dataset, args.task)

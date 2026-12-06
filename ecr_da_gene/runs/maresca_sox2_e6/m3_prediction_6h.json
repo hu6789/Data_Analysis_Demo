@@ -1,0 +1,32 @@
+{
+  "source": "runs/maresca_sox2_e6/prediction_6h.json",
+  "held_out": "6H",
+  "RNA_training_times": [
+    "NT",
+    "0.5H",
+    "1H",
+    "2H"
+  ],
+  "DR_rule": "median(Y_rel / ATAC_rel) over 0.5H, 1H, 2H",
+  "branches": {
+    "promoter_ATAC": {
+      "ATAC_feature": "timeseriespeak_106814",
+      "B1_proxy_6h": 1.0565651193570744,
+      "DR_locked": 0.9758820823663117,
+      "predicted_Y_6h": 1.0310829688337924,
+      "baseline_Y_if_DR_1": 1.0565651193570744
+    },
+    "SRR107_ATAC": {
+      "ATAC_feature": "timeseriespeak_106847",
+      "B1_proxy_6h": 1.0112748931534121,
+      "DR_locked": 1.0962940101639562,
+      "predicted_Y_6h": 1.1086546079932806,
+      "baseline_Y_if_DR_1": 1.0112748931534121
+    }
+  },
+  "unknown": {
+    "E6": null,
+    "R": null,
+    "between_point_update": null
+  }
+}

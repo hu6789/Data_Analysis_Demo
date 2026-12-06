@@ -1,0 +1,17 @@
+condition	assay	rep	gsm	file	region	covered_bp	region_bp	mean0	url
+基线0h	ATAC	1	GSM5896532	GSM5896532_ATAC-seq_0h_rep1.bw	ATAC_peak_29030	341	341	37.56813125106946	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5896nnn/GSM5896532/suppl/GSM5896532_ATAC-seq_0h_rep1.bw
+基线0h	ATAC	2	GSM5896533	GSM5896533_ATAC-seq_0h_rep2.bw	ATAC_peak_29030	341	341	38.29730050654705	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5896nnn/GSM5896533/suppl/GSM5896533_ATAC-seq_0h_rep2.bw
+基线0h	TT	1	GSM5896524	GSM5896524_TT-seq_0h_rep1_plus.bw	transcript_11843_plus	28550	28550	109.429907864756	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5896nnn/GSM5896524/suppl/GSM5896524_TT-seq_0h_rep1_plus.bw
+基线0h	TT	2	GSM5896525	GSM5896525_TT-seq_0h_rep2_plus.bw	transcript_11843_plus	28550	28550	96.67820848412772	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5896nnn/GSM5896525/suppl/GSM5896525_TT-seq_0h_rep2_plus.bw
+耗竭15h	ATAC	1	GSM5896534	GSM5896534_ATAC-seq_15h_rep1.bw	ATAC_peak_29030	341	341	29.066886487944036	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5896nnn/GSM5896534/suppl/GSM5896534_ATAC-seq_15h_rep1.bw
+耗竭15h	ATAC	2	GSM5896535	GSM5896535_ATAC-seq_15h_rep2.bw	ATAC_peak_29030	341	341	22.96911999207438	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5896nnn/GSM5896535/suppl/GSM5896535_ATAC-seq_15h_rep2.bw
+耗竭15h	TT	1	GSM5896526	GSM5896526_TT-seq_15h_rep1_plus.bw	transcript_11843_plus	28550	28550	110.54403161865609	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5896nnn/GSM5896526/suppl/GSM5896526_TT-seq_15h_rep1_plus.bw
+耗竭15h	TT	2	GSM5896527	GSM5896527_TT-seq_15h_rep2_plus.bw	transcript_11843_plus	28550	28550	116.52768827139391	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5896nnn/GSM5896527/suppl/GSM5896527_TT-seq_15h_rep2_plus.bw
+恢复4.5h	ATAC	1	GSM5896536	GSM5896536_ATAC-seq_4.5h_Recovery_rep1.bw	ATAC_peak_29030	341	341	36.19380827313644	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5896nnn/GSM5896536/suppl/GSM5896536_ATAC-seq_4.5h_Recovery_rep1.bw
+恢复4.5h	ATAC	2	GSM5896537	GSM5896537_ATAC-seq_4.5h_Recovery_rep2.bw	ATAC_peak_29030	341	341	26.865741092088985	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5896nnn/GSM5896537/suppl/GSM5896537_ATAC-seq_4.5h_Recovery_rep2.bw
+恢复4.5h	TT	1	GSM5896528	GSM5896528_TT-seq_4.5h_Recovery_rep1_plus.bw	transcript_11843_plus	28550	28550	109.59055731056868	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5896nnn/GSM5896528/suppl/GSM5896528_TT-seq_4.5h_Recovery_rep1_plus.bw
+恢复4.5h	TT	2	GSM5896529	GSM5896529_TT-seq_4.5h_Recovery_rep2_plus.bw	transcript_11843_plus	28550	28550	117.12355865558894	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5896nnn/GSM5896529/suppl/GSM5896529_TT-seq_4.5h_Recovery_rep2_plus.bw
+恢复9h	ATAC	1	GSM5896538	GSM5896538_ATAC-seq_9h_Recovery_rep1.bw	ATAC_peak_29030	341	341	39.706594500723476	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5896nnn/GSM5896538/suppl/GSM5896538_ATAC-seq_9h_Recovery_rep1.bw
+恢复9h	ATAC	2	GSM5896539	GSM5896539_ATAC-seq_9h_Recovery_rep2.bw	ATAC_peak_29030	341	341	38.7448703172969	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5896nnn/GSM5896539/suppl/GSM5896539_ATAC-seq_9h_Recovery_rep2.bw
+恢复9h	TT	1	GSM5896530	GSM5896530_TT-seq_9h_Recovery_rep1_plus.bw	transcript_11843_plus	28550	28550	130.7486343204662	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5896nnn/GSM5896530/suppl/GSM5896530_TT-seq_9h_Recovery_rep1_plus.bw
+恢复9h	TT	2	GSM5896531	GSM5896531_TT-seq_9h_Recovery_rep2_plus.bw	transcript_11843_plus	28550	28550	145.63256109623066	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5896nnn/GSM5896531/suppl/GSM5896531_TT-seq_9h_Recovery_rep2_plus.bw

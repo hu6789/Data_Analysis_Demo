@@ -1,0 +1,13 @@
+{
+  "observed_Y_6h": 1.1041282808715491,
+  "branches": {
+    "promoter_ATAC": {
+      "absolute_error": 0.07304531203775677,
+      "baseline_absolute_error": 0.047563161514474706
+    },
+    "SRR107_ATAC": {
+      "absolute_error": 0.00452632712173151,
+      "baseline_absolute_error": 0.092853387718137
+    }
+  }
+}

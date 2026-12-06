@@ -1,0 +1,3 @@
+source_panel,regulatory_genotype,reporter,mean_mrna_per_cell,half_life_min_assumed,half_life_source,estimated_rna_per_cell_min,structure_strain,pairing
+Fig7A,PHO4 pho80Δ,PHO5 promoter -> CFP,60.0,10.0,Fig7C-D; independent PHO80 wild-type shutoff,4.1588830833596715,yM8.14,genotype_matched_separate_assays
+Fig7B,pho4Δ pho80Δ,PHO5 promoter -> CFP,0.3,10.0,Fig7C-D; independent PHO80 wild-type shutoff,0.02079441541679836,,no_verified_wild_type_TATA_match

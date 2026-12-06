@@ -1,0 +1,4 @@
+gene,condition,collection_min,dna_fish_rep1_alleles,dna_fish_rep1_median_um,tt_window_start_min,tt_window_end_min,tt_rep1_CPM,tt_rep2_CPM,tt_mean_CPM,pairing
+GREB1,+E2,5,119,0.22,0,5,196.39837589244,135.39134764129,165.894861766865,condition_time_matched_separate_assays
+GREB1,+E2,10,141,0.22,,,,,,condition_time_matched_separate_assays
+GREB1,+E2,60,123,0.247,55,60,607.460632635961,647.232141447897,627.346387041929,condition_time_matched_separate_assays

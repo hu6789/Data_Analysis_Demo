@@ -1,0 +1,929 @@
+{
+  "mode": "observed_point_replay",
+  "observed_source": "runs/maresca_sox2_e6/observed_signals.tsv",
+  "inverse_source": "runs/maresca_sox2_e6/conditional_inverse.tsv",
+  "aggregation": "sum(normalized_count) / sum(NT normalized_count) across matched replicates",
+  "unknown": {
+    "E6": null,
+    "R": null,
+    "between_point_update": null
+  },
+  "branches": {
+    "promoter_ATAC": {
+      "history_version": "dc7689ddfad742389ffac2e0672342df62808402f6aecbc8392f8b3b38445698",
+      "assumption": "relative B1 proportional to promoter_ATAC",
+      "trace": [
+        {
+          "time": "NT",
+          "B1": 1.0,
+          "DR": 1.0,
+          "observed": 1.0,
+          "inverse_line": 2,
+          "evidence": {
+            "promoter_ATAC": {
+              "NT": {
+                "1": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106815",
+                  "feature_id": "timeseriespeak_106814",
+                  "measurement": "promoter_ATAC",
+                  "time": "NT",
+                  "rep": "1",
+                  "raw_count": "330",
+                  "size_factor": "1.283873766319777",
+                  "normalized_count": "257.03461559616153",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 10
+                },
+                "2": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106815",
+                  "feature_id": "timeseriespeak_106814",
+                  "measurement": "promoter_ATAC",
+                  "time": "NT",
+                  "rep": "2",
+                  "raw_count": "259",
+                  "size_factor": "0.7854083294790467",
+                  "normalized_count": "329.7647736582983",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 11
+                }
+              }
+            },
+            "Sox2_RNA": {
+              "NT": {
+                "1": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "NT",
+                  "rep": "1",
+                  "raw_count": "3610",
+                  "size_factor": "0.9018029785301437",
+                  "normalized_count": "4003.0916796082993",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 2
+                },
+                "2": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "NT",
+                  "rep": "2",
+                  "raw_count": "3889",
+                  "size_factor": "0.8804777013782307",
+                  "normalized_count": "4416.920489766481",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 3
+                }
+              }
+            }
+          },
+          "replayed": 1.0,
+          "residual": 0.0
+        },
+        {
+          "time": "0.5H",
+          "B1": 1.0593003283142215,
+          "DR": 0.9523815800829843,
+          "observed": 1.0088581204623224,
+          "inverse_line": 3,
+          "evidence": {
+            "promoter_ATAC": {
+              "NT": {
+                "1": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106815",
+                  "feature_id": "timeseriespeak_106814",
+                  "measurement": "promoter_ATAC",
+                  "time": "NT",
+                  "rep": "1",
+                  "raw_count": "330",
+                  "size_factor": "1.283873766319777",
+                  "normalized_count": "257.03461559616153",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 10
+                },
+                "2": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106815",
+                  "feature_id": "timeseriespeak_106814",
+                  "measurement": "promoter_ATAC",
+                  "time": "NT",
+                  "rep": "2",
+                  "raw_count": "259",
+                  "size_factor": "0.7854083294790467",
+                  "normalized_count": "329.7647736582983",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 11
+                }
+              },
+              "0.5H": {
+                "1": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106815",
+                  "feature_id": "timeseriespeak_106814",
+                  "measurement": "promoter_ATAC",
+                  "time": "0.5H",
+                  "rep": "1",
+                  "raw_count": "366",
+                  "size_factor": "1.2321770021259364",
+                  "normalized_count": "297.03524685862664",
+                  "fold_vs_same_rep_NT": "1.1556235185276051",
+                  "observed_line": 12
+                },
+                "2": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106815",
+                  "feature_id": "timeseriespeak_106814",
+                  "measurement": "promoter_ATAC",
+                  "time": "0.5H",
+                  "rep": "2",
+                  "raw_count": "230",
+                  "size_factor": "0.708648353180866",
+                  "normalized_count": "324.56153883320724",
+                  "fold_vs_same_rep_NT": "0.9842213746260156",
+                  "observed_line": 13
+                }
+              }
+            },
+            "Sox2_RNA": {
+              "NT": {
+                "1": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "NT",
+                  "rep": "1",
+                  "raw_count": "3610",
+                  "size_factor": "0.9018029785301437",
+                  "normalized_count": "4003.0916796082993",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 2
+                },
+                "2": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "NT",
+                  "rep": "2",
+                  "raw_count": "3889",
+                  "size_factor": "0.8804777013782307",
+                  "normalized_count": "4416.920489766481",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 3
+                }
+              },
+              "0.5H": {
+                "1": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "0.5H",
+                  "rep": "1",
+                  "raw_count": "6356",
+                  "size_factor": "1.5439095952397812",
+                  "normalized_count": "4116.821360264209",
+                  "fold_vs_same_rep_NT": "1.028410461153125",
+                  "observed_line": 4
+                },
+                "2": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "0.5H",
+                  "rep": "2",
+                  "raw_count": "3216",
+                  "size_factor": "0.7346195387973189",
+                  "normalized_count": "4377.776291201115",
+                  "fold_vs_same_rep_NT": "0.9911376719014845",
+                  "observed_line": 5
+                }
+              }
+            }
+          },
+          "replayed": 1.0088581204623224,
+          "residual": 0.0
+        },
+        {
+          "time": "1H",
+          "B1": 0.9802117633829268,
+          "DR": 0.9758820823663117,
+          "observed": 0.956571096810085,
+          "inverse_line": 4,
+          "evidence": {
+            "promoter_ATAC": {
+              "NT": {
+                "1": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106815",
+                  "feature_id": "timeseriespeak_106814",
+                  "measurement": "promoter_ATAC",
+                  "time": "NT",
+                  "rep": "1",
+                  "raw_count": "330",
+                  "size_factor": "1.283873766319777",
+                  "normalized_count": "257.03461559616153",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 10
+                },
+                "2": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106815",
+                  "feature_id": "timeseriespeak_106814",
+                  "measurement": "promoter_ATAC",
+                  "time": "NT",
+                  "rep": "2",
+                  "raw_count": "259",
+                  "size_factor": "0.7854083294790467",
+                  "normalized_count": "329.7647736582983",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 11
+                }
+              },
+              "1H": {
+                "1": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106815",
+                  "feature_id": "timeseriespeak_106814",
+                  "measurement": "promoter_ATAC",
+                  "time": "1H",
+                  "rep": "1",
+                  "raw_count": "284",
+                  "size_factor": "1.0871146527250817",
+                  "normalized_count": "261.24199438218795",
+                  "fold_vs_same_rep_NT": "1.016368918934393",
+                  "observed_line": 14
+                },
+                "2": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106815",
+                  "feature_id": "timeseriespeak_106814",
+                  "measurement": "promoter_ATAC",
+                  "time": "1H",
+                  "rep": "2",
+                  "raw_count": "230",
+                  "size_factor": "0.732610837447641",
+                  "normalized_count": "313.9456697109506",
+                  "fold_vs_same_rep_NT": "0.9520291273932752",
+                  "observed_line": 15
+                }
+              }
+            },
+            "Sox2_RNA": {
+              "NT": {
+                "1": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "NT",
+                  "rep": "1",
+                  "raw_count": "3610",
+                  "size_factor": "0.9018029785301437",
+                  "normalized_count": "4003.0916796082993",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 2
+                },
+                "2": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "NT",
+                  "rep": "2",
+                  "raw_count": "3889",
+                  "size_factor": "0.8804777013782307",
+                  "normalized_count": "4416.920489766481",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 3
+                }
+              },
+              "1H": {
+                "1": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "1H",
+                  "rep": "1",
+                  "raw_count": "3657",
+                  "size_factor": "0.9516069874165567",
+                  "normalized_count": "3842.973042818972",
+                  "fold_vs_same_rep_NT": "0.9600012566274787",
+                  "observed_line": 6
+                },
+                "2": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "1H",
+                  "rep": "2",
+                  "raw_count": "4475",
+                  "size_factor": "1.0626002797210163",
+                  "normalized_count": "4211.367233194125",
+                  "fold_vs_same_rep_NT": "0.9534623145133356",
+                  "observed_line": 7
+                }
+              }
+            }
+          },
+          "replayed": 0.956571096810085,
+          "residual": 0.0
+        },
+        {
+          "time": "2H",
+          "B1": 0.9586496814142851,
+          "DR": 1.1661545886734501,
+          "observed": 1.1179337249116097,
+          "inverse_line": 5,
+          "evidence": {
+            "promoter_ATAC": {
+              "NT": {
+                "1": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106815",
+                  "feature_id": "timeseriespeak_106814",
+                  "measurement": "promoter_ATAC",
+                  "time": "NT",
+                  "rep": "1",
+                  "raw_count": "330",
+                  "size_factor": "1.283873766319777",
+                  "normalized_count": "257.03461559616153",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 10
+                },
+                "2": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106815",
+                  "feature_id": "timeseriespeak_106814",
+                  "measurement": "promoter_ATAC",
+                  "time": "NT",
+                  "rep": "2",
+                  "raw_count": "259",
+                  "size_factor": "0.7854083294790467",
+                  "normalized_count": "329.7647736582983",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 11
+                }
+              },
+              "2H": {
+                "1": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106815",
+                  "feature_id": "timeseriespeak_106814",
+                  "measurement": "promoter_ATAC",
+                  "time": "2H",
+                  "rep": "1",
+                  "raw_count": "293",
+                  "size_factor": "1.164879672670219",
+                  "normalized_count": "251.52812507094814",
+                  "fold_vs_same_rep_NT": "0.9785768523339095",
+                  "observed_line": 16
+                },
+                "2": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106815",
+                  "feature_id": "timeseriespeak_106814",
+                  "measurement": "promoter_ATAC",
+                  "time": "2H",
+                  "rep": "2",
+                  "raw_count": "414",
+                  "size_factor": "1.331160080562944",
+                  "normalized_count": "311.0069224919369",
+                  "fold_vs_same_rep_NT": "0.9431174805050638",
+                  "observed_line": 17
+                }
+              }
+            },
+            "Sox2_RNA": {
+              "NT": {
+                "1": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "NT",
+                  "rep": "1",
+                  "raw_count": "3610",
+                  "size_factor": "0.9018029785301437",
+                  "normalized_count": "4003.0916796082993",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 2
+                },
+                "2": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "NT",
+                  "rep": "2",
+                  "raw_count": "3889",
+                  "size_factor": "0.8804777013782307",
+                  "normalized_count": "4416.920489766481",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 3
+                }
+              },
+              "2H": {
+                "1": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "2H",
+                  "rep": "1",
+                  "raw_count": "5394",
+                  "size_factor": "1.1558898774891984",
+                  "normalized_count": "4666.534507350079",
+                  "fold_vs_same_rep_NT": "1.1657326089036006",
+                  "observed_line": 8
+                },
+                "2": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "2H",
+                  "rep": "2",
+                  "raw_count": "4927",
+                  "size_factor": "1.038032162505528",
+                  "normalized_count": "4746.481060960153",
+                  "fold_vs_same_rep_NT": "1.0746131998430188",
+                  "observed_line": 9
+                }
+              }
+            }
+          },
+          "replayed": 1.1179337249116097,
+          "residual": 0.0
+        }
+      ]
+    },
+    "SRR107_ATAC": {
+      "history_version": "a392aac72fbe7aea824938aa00514a60fdf72d1ab17e17fcf92e5238f2c25d89",
+      "assumption": "relative B1 proportional to SRR107_ATAC",
+      "trace": [
+        {
+          "time": "NT",
+          "B1": 1.0,
+          "DR": 1.0,
+          "observed": 1.0,
+          "inverse_line": 2,
+          "evidence": {
+            "SRR107_ATAC": {
+              "NT": {
+                "1": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106848",
+                  "feature_id": "timeseriespeak_106847",
+                  "measurement": "SRR107_ATAC",
+                  "time": "NT",
+                  "rep": "1",
+                  "raw_count": "217",
+                  "size_factor": "1.283873766319777",
+                  "normalized_count": "169.01973207383955",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 18
+                },
+                "2": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106848",
+                  "feature_id": "timeseriespeak_106847",
+                  "measurement": "SRR107_ATAC",
+                  "time": "NT",
+                  "rep": "2",
+                  "raw_count": "127",
+                  "size_factor": "0.7854083294790467",
+                  "normalized_count": "161.69932916835475",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 19
+                }
+              }
+            },
+            "Sox2_RNA": {
+              "NT": {
+                "1": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "NT",
+                  "rep": "1",
+                  "raw_count": "3610",
+                  "size_factor": "0.9018029785301437",
+                  "normalized_count": "4003.0916796082993",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 2
+                },
+                "2": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "NT",
+                  "rep": "2",
+                  "raw_count": "3889",
+                  "size_factor": "0.8804777013782307",
+                  "normalized_count": "4416.920489766481",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 3
+                }
+              }
+            }
+          },
+          "replayed": 1.0,
+          "residual": 0.0
+        },
+        {
+          "time": "0.5H",
+          "B1": 0.9202441234823883,
+          "DR": 1.0962940101639562,
+          "observed": 1.0088581204623224,
+          "inverse_line": 3,
+          "evidence": {
+            "SRR107_ATAC": {
+              "NT": {
+                "1": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106848",
+                  "feature_id": "timeseriespeak_106847",
+                  "measurement": "SRR107_ATAC",
+                  "time": "NT",
+                  "rep": "1",
+                  "raw_count": "217",
+                  "size_factor": "1.283873766319777",
+                  "normalized_count": "169.01973207383955",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 18
+                },
+                "2": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106848",
+                  "feature_id": "timeseriespeak_106847",
+                  "measurement": "SRR107_ATAC",
+                  "time": "NT",
+                  "rep": "2",
+                  "raw_count": "127",
+                  "size_factor": "0.7854083294790467",
+                  "normalized_count": "161.69932916835475",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 19
+                }
+              },
+              "0.5H": {
+                "1": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106848",
+                  "feature_id": "timeseriespeak_106847",
+                  "measurement": "SRR107_ATAC",
+                  "time": "0.5H",
+                  "rep": "1",
+                  "raw_count": "182",
+                  "size_factor": "1.2321770021259364",
+                  "normalized_count": "147.70605171658482",
+                  "fold_vs_same_rep_NT": "0.8738982715465231",
+                  "observed_line": 20
+                },
+                "2": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106848",
+                  "feature_id": "timeseriespeak_106847",
+                  "measurement": "SRR107_ATAC",
+                  "time": "0.5H",
+                  "rep": "2",
+                  "raw_count": "111",
+                  "size_factor": "0.708648353180866",
+                  "normalized_count": "156.6362209151565",
+                  "fold_vs_same_rep_NT": "0.9686881307471181",
+                  "observed_line": 21
+                }
+              }
+            },
+            "Sox2_RNA": {
+              "NT": {
+                "1": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "NT",
+                  "rep": "1",
+                  "raw_count": "3610",
+                  "size_factor": "0.9018029785301437",
+                  "normalized_count": "4003.0916796082993",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 2
+                },
+                "2": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "NT",
+                  "rep": "2",
+                  "raw_count": "3889",
+                  "size_factor": "0.8804777013782307",
+                  "normalized_count": "4416.920489766481",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 3
+                }
+              },
+              "0.5H": {
+                "1": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "0.5H",
+                  "rep": "1",
+                  "raw_count": "6356",
+                  "size_factor": "1.5439095952397812",
+                  "normalized_count": "4116.821360264209",
+                  "fold_vs_same_rep_NT": "1.028410461153125",
+                  "observed_line": 4
+                },
+                "2": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "0.5H",
+                  "rep": "2",
+                  "raw_count": "3216",
+                  "size_factor": "0.7346195387973189",
+                  "normalized_count": "4377.776291201115",
+                  "fold_vs_same_rep_NT": "0.9911376719014845",
+                  "observed_line": 5
+                }
+              }
+            }
+          },
+          "replayed": 1.0088581204623224,
+          "residual": 0.0
+        },
+        {
+          "time": "1H",
+          "B1": 0.958067428046384,
+          "DR": 0.9984381775306251,
+          "observed": 0.956571096810085,
+          "inverse_line": 4,
+          "evidence": {
+            "SRR107_ATAC": {
+              "NT": {
+                "1": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106848",
+                  "feature_id": "timeseriespeak_106847",
+                  "measurement": "SRR107_ATAC",
+                  "time": "NT",
+                  "rep": "1",
+                  "raw_count": "217",
+                  "size_factor": "1.283873766319777",
+                  "normalized_count": "169.01973207383955",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 18
+                },
+                "2": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106848",
+                  "feature_id": "timeseriespeak_106847",
+                  "measurement": "SRR107_ATAC",
+                  "time": "NT",
+                  "rep": "2",
+                  "raw_count": "127",
+                  "size_factor": "0.7854083294790467",
+                  "normalized_count": "161.69932916835475",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 19
+                }
+              },
+              "1H": {
+                "1": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106848",
+                  "feature_id": "timeseriespeak_106847",
+                  "measurement": "SRR107_ATAC",
+                  "time": "1H",
+                  "rep": "1",
+                  "raw_count": "202",
+                  "size_factor": "1.0871146527250817",
+                  "normalized_count": "185.8129678352182",
+                  "fold_vs_same_rep_NT": "1.099356658274918",
+                  "observed_line": 22
+                },
+                "2": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106848",
+                  "feature_id": "timeseriespeak_106847",
+                  "measurement": "SRR107_ATAC",
+                  "time": "1H",
+                  "rep": "2",
+                  "raw_count": "96",
+                  "size_factor": "0.732610837447641",
+                  "normalized_count": "131.03819257500547",
+                  "fold_vs_same_rep_NT": "0.8103817947109344",
+                  "observed_line": 23
+                }
+              }
+            },
+            "Sox2_RNA": {
+              "NT": {
+                "1": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "NT",
+                  "rep": "1",
+                  "raw_count": "3610",
+                  "size_factor": "0.9018029785301437",
+                  "normalized_count": "4003.0916796082993",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 2
+                },
+                "2": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "NT",
+                  "rep": "2",
+                  "raw_count": "3889",
+                  "size_factor": "0.8804777013782307",
+                  "normalized_count": "4416.920489766481",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 3
+                }
+              },
+              "1H": {
+                "1": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "1H",
+                  "rep": "1",
+                  "raw_count": "3657",
+                  "size_factor": "0.9516069874165567",
+                  "normalized_count": "3842.973042818972",
+                  "fold_vs_same_rep_NT": "0.9600012566274787",
+                  "observed_line": 6
+                },
+                "2": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "1H",
+                  "rep": "2",
+                  "raw_count": "4475",
+                  "size_factor": "1.0626002797210163",
+                  "normalized_count": "4211.367233194125",
+                  "fold_vs_same_rep_NT": "0.9534623145133356",
+                  "observed_line": 7
+                }
+              }
+            }
+          },
+          "replayed": 0.956571096810085,
+          "residual": 0.0
+        },
+        {
+          "time": "2H",
+          "B1": 0.9650010402144212,
+          "DR": 1.1584792951758964,
+          "observed": 1.1179337249116097,
+          "inverse_line": 5,
+          "evidence": {
+            "SRR107_ATAC": {
+              "NT": {
+                "1": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106848",
+                  "feature_id": "timeseriespeak_106847",
+                  "measurement": "SRR107_ATAC",
+                  "time": "NT",
+                  "rep": "1",
+                  "raw_count": "217",
+                  "size_factor": "1.283873766319777",
+                  "normalized_count": "169.01973207383955",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 18
+                },
+                "2": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106848",
+                  "feature_id": "timeseriespeak_106847",
+                  "measurement": "SRR107_ATAC",
+                  "time": "NT",
+                  "rep": "2",
+                  "raw_count": "127",
+                  "size_factor": "0.7854083294790467",
+                  "normalized_count": "161.69932916835475",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 19
+                }
+              },
+              "2H": {
+                "1": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106848",
+                  "feature_id": "timeseriespeak_106847",
+                  "measurement": "SRR107_ATAC",
+                  "time": "2H",
+                  "rep": "1",
+                  "raw_count": "223",
+                  "size_factor": "1.164879672670219",
+                  "normalized_count": "191.4360815386397",
+                  "fold_vs_same_rep_NT": "1.132625636011582",
+                  "observed_line": 24
+                },
+                "2": {
+                  "source_file": "GSE209527_ATACseq_timeseries_counts.tsv.gz",
+                  "source_line": "106848",
+                  "feature_id": "timeseriespeak_106847",
+                  "measurement": "SRR107_ATAC",
+                  "time": "2H",
+                  "rep": "2",
+                  "raw_count": "170",
+                  "size_factor": "1.331160080562944",
+                  "normalized_count": "127.70815657881467",
+                  "fold_vs_same_rep_NT": "0.7897877946410659",
+                  "observed_line": 25
+                }
+              }
+            },
+            "Sox2_RNA": {
+              "NT": {
+                "1": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "NT",
+                  "rep": "1",
+                  "raw_count": "3610",
+                  "size_factor": "0.9018029785301437",
+                  "normalized_count": "4003.0916796082993",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 2
+                },
+                "2": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "NT",
+                  "rep": "2",
+                  "raw_count": "3889",
+                  "size_factor": "0.8804777013782307",
+                  "normalized_count": "4416.920489766481",
+                  "fold_vs_same_rep_NT": "1.0",
+                  "observed_line": 3
+                }
+              },
+              "2H": {
+                "1": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "2H",
+                  "rep": "1",
+                  "raw_count": "5394",
+                  "size_factor": "1.1558898774891984",
+                  "normalized_count": "4666.534507350079",
+                  "fold_vs_same_rep_NT": "1.1657326089036006",
+                  "observed_line": 8
+                },
+                "2": {
+                  "source_file": "GSE209526_TTchemseq_timeseries_counts.tsv.gz",
+                  "source_line": "5649",
+                  "feature_id": "transcribed-unit_5648",
+                  "measurement": "Sox2_RNA",
+                  "time": "2H",
+                  "rep": "2",
+                  "raw_count": "4927",
+                  "size_factor": "1.038032162505528",
+                  "normalized_count": "4746.481060960153",
+                  "fold_vs_same_rep_NT": "1.0746131998430188",
+                  "observed_line": 9
+                }
+              }
+            }
+          },
+          "replayed": 1.1179337249116097,
+          "residual": 0.0
+        }
+      ]
+    }
+  }
+}

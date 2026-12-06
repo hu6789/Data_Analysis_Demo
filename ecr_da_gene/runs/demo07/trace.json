@@ -1,0 +1,40 @@
+{
+  "task": {
+    "formula_version": "teto7_v1",
+    "source": "synthetic acceptance fixture",
+    "tick_seconds": 1,
+    "initial_M": 0,
+    "k_on": 1,
+    "k_off": 1,
+    "k_trs": 2,
+    "n": [
+      1,
+      0
+    ]
+  },
+  "trace": [
+    {
+      "tick": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 1.0,
+      "n": 1.0,
+      "previous_M": 0.0,
+      "M": 0.43233235838169365,
+      "delta_M": 0.43233235838169365,
+      "delta_Y": 0.5676676416183064,
+      "cumulative_Y": 0.5676676416183064
+    },
+    {
+      "tick": 1,
+      "start_seconds": 1.0,
+      "end_seconds": 2.0,
+      "n": 0.0,
+      "previous_M": 0.43233235838169365,
+      "M": 0.1590461864017892,
+      "delta_M": -0.27328617197990446,
+      "delta_Y": 0.5465723439598089,
+      "cumulative_Y": 1.1142399855781153
+    }
+  ],
+  "window_total": 1.1142399855781153
+}
